@@ -1,0 +1,25 @@
+{
+  "test": [
+    {
+      "name": "sfsfsfff",
+      "email": "mohan@21183gmail.com",
+      "contact": 1234567890,
+      "password": "Vas@1234",
+      "id": "23dd"
+    },
+    {
+      "id": "15e2",
+      "password": "23werrw",
+      "contact": 1236457334,
+      "email": "nikhilverma@21183gmail.com",
+      "name": "Nikhil Verma"
+    },
+    {
+      "id": "d280",
+      "password": "131qwe",
+      "contact": 2342424234,
+      "email": "nidffsd@gmail.com",
+      "name": "were"
+    }
+  ]
+}
