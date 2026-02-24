@@ -1,0 +1,1705 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        #outer {
+            width: 1250px;
+            min-height: 500px;
+            margin: 0px auto;
+        }
+
+        header {
+            width: 1250px;
+            height: 70px;
+            background-color: #ffffff;
+        }
+
+        .header1 {
+            width: 300px;
+            height: 70px;
+            float: left;
+            display: flex;
+            align-items: center;
+
+        }
+
+        .header2 {
+            width: 350px;
+            height: 70px;
+            float: left;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .delivertime {
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .delivertime select {
+            background: transparent;
+            border: none;
+        }
+
+        .header2 input {
+            width: 300px;
+            height: 40px;
+            background-color: #f8f8f8;
+            border: none;
+            border-radius: 0 5px 5px 0;
+            padding: 0px 10px;
+            box-sizing: border-box;
+            border: 1px solid #dedbdb;
+            border-left: none;
+        }
+
+        .header2 input:focus {
+            border: none;
+            outline: none;
+        }
+
+        .header2 span {
+            padding: 10px 0 10px 10px;
+            background-color: #f8f8f8;
+            border-radius: 5px 0px 0px 5px;
+            border: 1px solid #f2f2f2;
+            border-right: none;
+        }
+
+        .loginbtn {
+            padding: 8px 15px;
+            box-sizing: border-box;
+            border: none;
+            background-color: transparent;
+            font-size: 15px;
+        }
+
+        .buybutton {
+            background-color: #e5e5e5;
+            padding: 10px 15px;
+            color: white;
+            border-radius: 5px;
+
+        }
+
+        .slider {
+            width: 1250px;
+            height: 200px;
+            padding: 15px 20px;
+            box-sizing: border-box;
+
+        }
+
+        .slider img {
+            border-radius: 15px;
+        }
+
+        .imgcard {
+            width: 1250px;
+            height: 250px;
+            display: flex;
+            align-items: center;
+        }
+
+        .imgcard1 {
+            width: 320px;
+            height: 200px;
+            background-color: yellow;
+            float: left;
+            margin-left: 22px;
+            border-radius: 15px;
+        }
+
+        .imgcard img {
+            width: 100%;
+            height: 100%;
+            border-radius: 15px;
+            cursor: pointer;
+        }
+
+        .multicard {
+            width: 1250px;
+            height: 470px;
+
+        }
+
+        .multicard1 {
+            width: 1250px;
+            height: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mc1 {
+            width: 127px;
+            height: 180px;
+            margin-left: 12px;
+        }
+
+        .mc1a {
+            width: 127px;
+            height: 190px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mc1a img {
+            width: 100%;
+            height: 100%;
+            border-radius: 5px;
+        }
+
+        .mc1b p {
+            margin-top: 15px;
+        }
+
+        .single-product-card {
+            width: 1250px;
+            height: 350px;
+        }
+
+        .heading-card {
+            width: 1250px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            padding: 0px 10px;
+            box-sizing: border-box;
+        }
+
+        .single-card {
+            width: 1250px;
+            height: 300px;
+            display: flex;
+            align-items: center;
+        }
+
+        .sc1 {
+            width: 200px;
+            height: 290px;
+            border: 1px solid #ebebeb;
+            margin-left: 10px;
+            box-shadow: 1px 1px 10px #edebeb;
+        }
+
+        .single-card-image {
+            width: 200px;
+            height: 160px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .single-card-text {
+            width: 200px;
+            height: 90px;
+            padding: 5px 10px;
+            box-sizing: border-box;
+        }
+
+        .single-card-price {
+            width: 200px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 5px 12px;
+            box-sizing: border-box;
+        }
+
+        .single-card-text p {
+            margin-top: 3px;
+        }
+
+        .single-card-price button {
+            padding: 5px 13px;
+            box-sizing: border-box;
+            font-weight: bold;
+            color: green;
+            border: 1px solid green;
+            border-radius: 4px;
+            background-color: #f7fff9;
+        }
+
+        .footer {
+            width: 1250px;
+            height: 400px;
+            margin-top: 40px;
+            display: flex;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .foot1 {
+            width: 500px;
+            height: 390px;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .foot2 {
+            width: 750px;
+            height: 390px;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .foot1a {
+            width: 500px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            padding-left: 10px;
+            box-sizing: border-box;
+
+        }
+
+        .foot1b {
+            width: 500px;
+            height: 320px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .foot1 h2 {
+            margin-bottom: 15px;
+        }
+
+        .foot1 p {
+            margin-bottom: 10px;
+            font-size: 12px;
+        }
+
+        .fb1 {
+            width: 160px;
+            height: 320px;
+        }
+
+        .foot2a {
+            width: 750px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            padding-left: 10px;
+            box-sizing: border-box;
+        }
+
+        .foot2b {
+            width: 750px;
+            height: 320px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .foot2b1 {
+            width: 235px;
+            height: 320px;
+        }
+
+        .foot2b1 p {
+            margin-bottom: 10px;
+            font-size: 12px;
+        }
+
+        .footer2 {
+            width: 1250px;
+            height: 80px;
+            background-color: #fcfcfc;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            font-size: 13px;
+        }
+        .footer2 span{
+            margin-left: 10px;
+        }
+        .footer2 span i{
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+
+
+        <header>
+            <div class="header1" style="padding: 0 10px; box-sizing: border-box;">
+                <img src="./image24/image.png" width="150px" alt="">
+            </div>
+            <div class="header1">
+                <div class="delivertime">
+                    <div style="font-weight: bold; font-size: 20px;">Delivery in 8 minutes</div>
+                    <div><select>
+                            <option>Lorem ipsum dolor sit amet.</option>
+                        </select></div>
+                </div>
+            </div>
+            <div class="header2">
+                <span><i class="fa-solid fa-magnifying-glass"></i></span>
+                <input type="search" placeholder="Search sugar">
+            </div>
+            <div class="header1" style="padding:0 20px; box-sizing: border-box;justify-content: space-around;">
+                <button class="loginbtn">Login</button>
+                <div class="buybutton">
+                    <span><i class="fa-solid fa-cart-shopping"></i></span>
+                    <span>My Cart</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="slider">
+            <img src="./image24/slider.jpg" width="100%" alt="">
+        </div>
+
+        <div class="imgcard">
+            <div class="imgcard1"><img src="./image24/imgcard.avif" alt=""></div>
+            <div class="imgcard1"><img src="./image24/imgcard2.jpg" alt=""></div>
+            <div class="imgcard1"><img src="./image24/imgcard3.jpg" alt=""></div>
+        </div>
+
+        <div class="multicard">
+
+            <div class="multicard1">
+                <div class="mc1" style="margin-left: 4px;">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-12/paan-corner_web.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-2_10.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-3_9.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-4_9.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-5_4.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-6_5.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-8_4.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-9_3.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-10.png" alt="">
+                    </div>
+                    
+                </div>
+
+            </div>
+
+            <div class="multicard1">
+                <div class="mc1" style="margin-left: 4px;">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-11.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-12.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-13.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-14.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-15.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-16.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-17.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-19.png" alt="">
+                    </div>
+                    
+                </div>
+                <div class="mc1">
+                    <div class="mc1a">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-20.png" alt="">
+                    </div>
+                    
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="single-product-card">
+
+            <div class="heading-card">
+                <div style="font-size: 25px; font-weight: bold;">Dairy, Bread & Eggs</div>
+            </div>
+
+            <div class="single-card">
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/628c97e0-5ed4-425d-a667-1d3bfa6f0bde.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/3af56c86-9a93-4d0c-a8d5-cf38493e4120.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/5734b087-3ad9-485f-bbe2-52079cd9e35d.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/613787ac-f983-4cfb-b534-e219c8d47b39.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/33b36058-df6a-4114-b924-a93af19e94f5.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/e47341cd-d920-4c0a-a9f2-20d663976cd0.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+
+        <div class="single-product-card" style="margin-top: 20px;">
+
+            <div class="heading-card">
+                <div style="font-size: 25px; font-weight: bold;">Rolling paper & tobacco</div>
+            </div>
+
+            <div class="single-card">
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/500d636d-e59e-4835-a0e5-3d8e7ad26d3b.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/71ddb6c0-c8d8-47fb-80d6-e89bce9fd498.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/f53cbbd4-0a1f-4878-9de9-600f9549d725.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/0f8ebd88-7b67-4542-bda1-87f8182d767d.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2a6eb6af-8143-4195-a788-c350255a8e1e.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/90c1209b-2ee3-4699-b4d3-44021588e077.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="single-product-card" style="margin-top: 20px;">
+
+            <div class="heading-card">
+                <div style="font-size: 25px; font-weight: bold;">Snacks & Munchies</div>
+            </div>
+
+            <div class="single-card">
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2a55bb8b-bf09-454b-9233-cc00404c6a5c.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/4a2d5e14-4425-4d2d-8958-6d51c6fd73d9.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/4a2d5e14-4425-4d2d-8958-6d51c6fd73d9.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/fe70ea27-8ead-446d-be12-f8f8d45c4d0e.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/0152278c-3d9b-4338-ae6b-b861503c981b.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/3eae3870-eb2a-43eb-ad30-967d17f7d691.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+        <div class="single-product-card" style="margin-top: 20px;">
+
+            <div class="heading-card">
+                <div style="font-size: 25px; font-weight: bold;">Hookah</div>
+            </div>
+
+            <div class="single-card">
+
+                 <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=540/da/cms-assets/cms/product/0b475c4e-7593-4a75-8fcd-ea5a1ddc0c03.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/669a9b3f-7d5e-434e-bec2-f976bc976916.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/256f5f91-a62a-4934-a0d6-af85f9883ac4.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=540/da/cms-assets/cms/product/673dee12-f15a-4a35-8deb-b1a6048806b9.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=540/da/cms-assets/cms/product/043e45a9-9258-47a3-b1d8-7ce3f962f919.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=540/da/cms-assets/cms/product/2603c37b-5d73-4e4a-a03b-fe0db66379c3.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+        <div class="single-product-card" style="margin-top: 20px;">
+
+            <div class="heading-card">
+                <div style="font-size: 25px; font-weight: bold;">Mouth fresheners</div>
+            </div>
+
+            <div class="single-card">
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/b9afc76e-7bdd-4dce-9c72-9e82d9e810e1.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/d37286d5-2122-4fe2-97fa-5a809e8f7d6f.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/e694cfd2-f279-4d46-942c-5b9b70d2c1c3.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/c1e77c82-cd6d-466a-9825-738e0d8c9742.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/d37286d5-2122-4fe2-97fa-5a809e8f7d6f.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/8d7300e6-54ee-439e-b50c-aa8e6d6833f1.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="single-product-card" style="margin-top: 20px;">
+
+            <div class="heading-card">
+                <div style="font-size: 25px; font-weight: bold;">Cold Drinks & Juices</div>
+            </div>
+
+            <div class="single-card">
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/0560aae3-45aa-4985-96d5-0e42687882ea.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6771100f-3fad-40fb-80ff-4781de705832.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/a8bdf605-84b1-4664-97ac-4a61603b3cac.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/08cb3ea9-0e25-4cb4-a062-d8626ea2482e.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/14722b58-020b-4167-a254-8780c36c6949.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6834c88e-a97d-44cc-8c41-273f5f39c5eb.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+        <div class="single-product-card" style="margin-top: 20px;">
+
+            <div class="heading-card">
+                <div style="font-size: 25px; font-weight: bold;">Candies & Gums</div>
+            </div>
+
+            <div class="single-card">
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/4f10d180-8987-4870-9c5a-04635e58005b.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/12822984-7022-44ea-9975-61892ee10652.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/7420f5a7-bd7b-4c2b-929f-d6034bb254a0.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/50e316ae-2ac9-46ed-8967-89ada49b06fd.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/ced86243-43f2-4939-8af9-98f8dd7be6ca.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="sc1" style="margin-left: 5px;">
+                    <div class="single-card-image">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/84af17fc-39fd-44f8-ab89-69cc2bd6c2a6.png" width="80%" alt="">
+                    </div>
+                    <div class="single-card-text">
+                        <p style="font-size: 10px; font-weight: bold;">
+                            <span>ic</span>
+                            <span>MINS</span>
+                        </p>
+                        <p style="font-size: 17px; font-weight: bold;">Amul Gold Full Cream Milk</p>
+                        <p style="font-size: 13px; color: gray; margin-top: 7px;">500ml</p>
+                    </div>
+                    <div class="single-card-price">
+                        <div>
+                            <span><i class="fa-solid fa-indian-rupee-sign"></i></span>
+                            <span style="font-weight: bold;">35</span>
+                        </div>
+                        <div>
+                            <button class="btn">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+        <div class="footer">
+            <div class="foot1">
+                <div class="foot1a">
+                    <h2>Useful Links</h2>
+                </div>
+                <div class="foot1b">
+                    <div class="fb1">
+                        <p>Blog</p>
+                        <p>Privacy</p>
+                        <p>Terms</p>
+                        <p>Blog</p>
+                        <p>FAQs</p>
+                        <p>Security</p>
+                        <p>Contact</p>
+                    </div>
+
+                    <div class="fb1">
+                        <p>Partner</p>
+                        <p>Franchise</p>
+                        <p>Franchise</p>
+                        <p>Seller</p>
+                        <p>Warehouse</p>
+                        <p>Deliver</p>
+                        <p>Resources</p>
+                    </div>
+
+                    <div class="fb1">
+                        <p>Recipes</p>
+                        <p>Bistro</p>
+                        <p>District</p>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <div class="foot2">
+                <div class="foot2a">
+                    <h2>Categories</h2><span style="color: green;margin-left: 20px;">See all</span>
+                </div>
+                <div class="foot2b">
+                    <div class="foot2b1">
+                        <p>Vegetables & Fruits</p>
+                        <p>Cold Drinks & Juices</p>
+                        <p>Bakery & Biscuits</p>
+                        <p>Dry Fruits, Masala & Oil</p>
+                        <p>Paan Corner</p>
+                        <p>Pharma & Wellness</p>
+                        <p>Personal Care</p>
+                        <p>Kitchen & Dining</p>
+                        <p>Stationery Needs</p>
+                        <p>Print Store</p>
+                    </div>
+
+                    <div class="foot2b1">
+                        <p>Dairy & Breakfast</p>
+                        <p>Instant & Frozen Food</p>
+                        <p>Sweet Tooth</p>
+                        <p>Sauces & Spreads</p>
+                        <p>Organic & Premium</p>
+                        <p>Cleaning Essentials</p>
+                        <p>Pet Care</p>
+                        <p>Fashion & Accessories</p>
+                        <p>Books</p>
+
+                    </div>
+                    <div class="foot2b1">
+                        <p> Munchies</p>
+                        <p>Tea, Coffee & Health Drinks</p>
+                        <p>Atta, Rice & Dal</p>
+                        <p>Chicken, Meat & Fish</p>
+                        <p>Baby Care</p>
+                        <p>Home & Office</p>
+                        <p>Beauty & Cosmetics</p>
+                        <p>Electronics & Electricals</p>
+                        <p>Tea, Coffee & Health </p>
+                        <p> Atta, Rice & Dal</p>
+
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer2">
+            <div>&copy;Bink Commerce Private Limited,2016-2025</div>
+            <div>
+                <span>Download App</span>
+                <span>
+                    <img src="https://blinkit.com/d61019073b700ca49d22.png" width="90px" alt="">
+                </span>
+                <span>
+                    <img src="https://blinkit.com/8ed033800ea38f24c4f0.png" width="90px" alt="">
+                </span>
+                <span><i class="fa-brands fa-facebook"></i></span>
+                <span><i class="fa-brands fa-square-x-twitter"></i></span>
+                <span>
+                    <i class="fa-brands fa-square-instagram"></i>
+                </span>
+                <span><i class="fa-brands fa-linkedin"></i></span>
+                <span></span>
+            </div>
+        </div>
+
+        <div class="footer3" style="padding: 10px 5px; box-sizing: border-box; font-size: 13px;">
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Architecto dignissimos, repellat molestias
+                aliquid magnam consequatur error incidunt dolorem deleniti, id a voluptates cumque! Fugit nesciunt earum
+                iure deserunt quae rem?
+                tenetur? Mollitia laborum commodi possimus! Non, nobis expedita.</p>
+        </div>
+
+    </div>
+</body>
+
+</html>

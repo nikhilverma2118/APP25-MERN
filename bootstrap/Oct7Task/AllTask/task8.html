@@ -1,0 +1,57 @@
+<html>
+
+<head lang="en">
+    <title>Bootstrap Example</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="../../css/bootstrap.css" rel="stylesheet">
+    <link href="../../css/all.css" rel="stylesheet">
+    <style>
+        .icon {
+            height: 35px;
+            width: 35px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Button trigger modal -->
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Open Website
+</button>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container" style="min-height:200px;">
+                        <div class="row" style="min-height:200px;">
+                            <div class="col-11 mx-auto">
+                                <div class="text-center fs-3 mb-3">Login</div>
+                                <div><input type="text" placeholder="CodeHim" class="form-control" /><br/>
+                                    <input type="password" placeholder="Your Password" class="form-control mb-3" />
+                                    <input type="submit" value="Login" class="form-control btn text-bg-primary" />
+                                </div>
+                                <div class="text-secondary text-center">or use a social network</div>
+                                <div class="text-center"><i class="fa-brands fa-twitter rounded-circle rounded bg-secondary text-light icon pt-2 fs-0 mx-1"></i><i class="fa-brands fa-facebook r rounded-circle rounded bg-secondary text-light icon pt-2 fs-0"></i><i class="mx-1 fa-brands fa-linkedin  rounded-circle rounded bg-secondary text-light icon pt-2 fs-0"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <div class="text-center">Not a member yet? <span class="text-info">Sign Up</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../js/bootstrap.js"></script>
+</body>
+
+</html>

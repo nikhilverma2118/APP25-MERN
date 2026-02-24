@@ -1,0 +1,122 @@
+#container{
+    width: 600px;
+    height: 600px;
+    background-color: red;
+
+}
+#a{
+    width: 100px;
+    height: 600px;
+    background-color: yellow;
+    float: left;
+}
+#b{
+    width: 500px;
+    height: 600px;
+    background-color: rgb(65, 65, 7);
+    float: left;
+}
+#b1{
+    width: 500px;
+    height: 100px;
+    background-color: rgb(20, 17, 189);
+}
+#b2{
+    width: 500px;
+    height: 500px;
+    background-color: rgb(97, 97, 36);
+}
+#b21{
+    width: 400px;
+    height:500px ;
+    background-color: yellowgreen;
+    float: left;
+}
+#b22{
+    width: 100px;
+    height:500px ;
+    background-color: rgb(72, 102, 12);
+    float: left;
+}
+#b211{
+    width: 400px;
+    height: 75px;
+    background-color: red;
+}
+#b212{
+    width: 400px;
+    height: 240px;
+    background-color: rgb(40, 63, 163);
+}
+#b213{
+    width: 400px;
+    height: 100px;
+    background-color: rgb(194, 19, 135);
+}
+#b214{
+    width: 400px;
+    height: 85px;
+    background-color: rgb(97, 21, 121);
+}
+#b2121{
+    width: 100px;
+    height:240px ;
+    background-color: yellowgreen;
+    float: left;
+}
+#b2122{
+    width: 200px;
+    height:240px ;
+    background-color: rgb(68, 35, 121);
+    float: left;
+}
+#b2123{
+    width: 100px;
+    height:240px ;
+    background-color: rgb(31, 187, 127);
+    float: left;
+}
+#b21221{
+    width: 200px;
+    height: 60px;
+    background-color: rgb(36, 111, 146);
+}
+#b21222{
+    width: 200px;
+    height: 60px;
+    background-color: rgb(106, 16, 158);
+}
+#b21223{
+    width: 200px;
+    height: 60px;
+    background-color: rgb(74, 150, 45);
+}
+#b21224{
+    width: 200px;
+    height: 60px;
+    background-color: rgb(207, 19, 66);
+}
+#b212221{
+    width: 100px;
+    height: 60px;
+    background-color: rgb(17, 187, 130);
+    float: left;
+}
+#b212222{
+    width: 100px;
+    height: 60px;
+    background-color: rgb(139, 16, 109);
+    float: left;
+}
+#b212231{
+    width: 100px;
+    height: 60px;
+    background-color: rgb(99, 14, 179);
+    float: left;
+}
+#b212232{
+    width: 100px;
+    height: 60px;
+    background-color: rgb(172, 35, 149);
+    float: left;
+}

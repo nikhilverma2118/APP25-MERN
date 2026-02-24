@@ -1,0 +1,28 @@
+{
+  "user": [
+    {
+      "username": "n_ku_verma",
+      "name": "sohan verma",
+      "email": "nsachinverma@21183gmail.com",
+      "id": "4101"
+    }
+  ],
+  "task1": [],
+  "axois": [
+    {
+      "name": "nikhil",
+      "email": "n@gmail.com",
+      "id": "322c"
+    },
+    {
+      "id": "48c9",
+      "name": "mohan",
+      "age": 43
+    },
+    {
+      "id": "d234",
+      "name": "mohan",
+      "age": 43
+    }
+  ]
+}

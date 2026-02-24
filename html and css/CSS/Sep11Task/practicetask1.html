@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        .outer{
+            width:750px;
+            height:600px;
+            background-color: #8a2a2a;
+            margin: 0px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .inner{
+            width:650px;
+            height:550px;
+            background-color:white;
+            margin: 10px auto;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            
+        }
+
+        .inner input{
+            width:500px;
+            height: 30px;
+            border:none;
+            border-bottom:2px solid black;
+            margin-bottom: 40px;
+        }
+        .inner textarea{
+            width:500px;
+            height: 50px;
+            border:none;
+            border-bottom:2px solid black ;
+            margin-bottom: 40px;
+        }
+
+        button{
+            padding:15px 20px;
+            background:linear-gradient(to right,#73303b,#a84b4b);
+            border: none;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="outer">
+        <div class="inner">
+            <h2>
+                Contact Us
+            </h2>
+
+            <label>
+                name : <br>
+                <input type="text">
+            </label>
+
+            <label>
+                Email : <br>
+                <input type="text">
+            </label>
+
+            <label>
+                Message : <br>
+                <textarea></textarea>
+            </label>
+
+            <form>
+                <button>Send Your Message </button>
+            </form>
+
+
+        </div>
+    </div>
+</body>
+</html>

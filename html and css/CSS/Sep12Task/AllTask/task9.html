@@ -1,0 +1,77 @@
+<html>
+
+<head>
+    <style>
+        body {
+            background: url("../26_08_2025/image/key.jpeg");
+            background-size: cover;
+        }
+        
+        #outer {
+            height: 600px;
+            width: 400px;
+            margin-top: 50px;
+            margin-left: 100px;
+            background: white;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+        
+        .txt {
+            height: 30px;
+            width: 100%;
+            margin-bottom: 20px;
+            border: none;
+            border-bottom: 1px solid grey;
+        }
+        
+         ::placeholder {
+            color: GREY;
+        }
+        
+        .row {
+            font-weight: bold;
+            font-size: 17px;
+            margin-bottom: 20px;
+        }
+        
+        .btn {
+            width: 50%;
+            height: 30px;
+            border-radius: 5px;
+            border: none;
+            background: #4d68b1;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+        <div class="row">EDUCATION APPOINTMENT FO0RM</div>
+        <div>
+            <label><input type="text" class="txt" placeholder="Title"/></label>
+            <label><input type="text" class="txt" placeholder="Your Name"/></label>
+            <label><input type="email" class="txt" placeholder="Email"/></label>
+            <label><input type="number" class="txt" placeholder="Phone Number"/></label>
+            <label><input type="text" class="txt" placeholder="Course Type"/></label>
+        </div><br/>
+        <div class="row">How would you like to be located?</div>
+        <div>
+
+            <label><select class="txt">
+                <option style="color:grey;">By phone</option>
+            </select></label> <label><select class="txt">
+                <option>Hours: 8am 10pm</option>
+            </select></label>
+        </div>
+        <div>
+            <input type="checkbox" />
+            <font color="grey">I agre to the</font>
+            <a href="">Terms and conditions</a>
+        </div><br/>
+        <div><button class="btn">Request an appointment</button></div>
+    </div>
+</body>
+
+</html>

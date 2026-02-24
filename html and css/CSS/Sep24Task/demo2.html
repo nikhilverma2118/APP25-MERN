@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        a:visited{
+            color: red;
+        }
+        a:active{
+            color: yellow;
+        }
+        a:link{
+            color: green;
+        }
+
+        /* tr:first-child{
+            background-color: red;
+        }
+        tr:last-child{
+            background-color: green;
+        } */
+
+        /* tr:nth-child(odd){
+            background-color: purple;
+        }
+        tr:nth-child(even){
+            background-color: yellow;
+        } */
+
+        tr:nth-child(2){
+            background-color: brown;
+        }
+
+        input:focus{
+            background-color: red;
+            outline:none;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+   <a href="#">Link1</a>
+   <a href="#">Link2</a>
+   <a href="#">Link3</a>
+   <a href="#">Link4</a>
+
+   <hr>
+   <table border="1" borderColor="red">
+    <tr >
+        <th>Name</th>
+        <th>City</th>
+        <th>Course</th>
+    </tr>
+    <tr>
+        <td>sohan</td>
+        <td>lucknow</td>
+        <td>cse</td>
+    </tr>
+    <tr>
+        <td>rohan</td>
+        <td>mumbai</td>
+        <td>cse</td>
+    </tr>
+    <tr>
+        <td>mohan</td>
+        <td>lucknow</td>
+        <td>cse</td>
+    </tr>
+   </table>
+
+   <hr>
+
+   <input type="text">
+
+</body>
+</html>

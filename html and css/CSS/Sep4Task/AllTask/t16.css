@@ -1,0 +1,118 @@
+#container{
+    width: 400px;
+    height: 400px;
+    background-color: red;
+}
+
+#a{
+    width:400px ;
+    height: 200px;
+    background-color: green;
+    float: left;
+}
+#b{
+    width:400px ;
+    height: 200px;
+    background-color: rgb(50, 10, 194);
+    float: left;
+}
+#a1{
+    width: 200px;
+    height: 200px;
+    background-color: grey;
+    float: left;
+}
+#a2{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(224, 3, 3);
+    float: left;
+}
+#a11{
+    width: 50px;
+    height: 200px;
+    background-color: yellow;
+    float: left;
+}
+#a12{
+    width: 150px;
+    height: 200px;
+    background-color: rgb(9, 206, 114);
+    float: left;
+}
+#a121{
+    width: 150px;
+    height: 150px;
+    background-color: rgb(25, 100, 185);
+}
+#a122{
+    width: 150px;
+    height: 150px;
+    background-color: rgb(12, 214, 120);
+}
+#a21{
+    width: 200px;
+    height: 50px;
+    background-color: burlywood;
+}
+#a22{
+    width: 200px;
+    height: 150px;
+    background-color: rgb(253, 147, 9);
+}
+#b1{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(116, 116, 36);
+    float: left;
+}
+#b2{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(15, 122, 155);
+    float: left;
+}
+#b11{
+    width: 200px;
+    height: 150px;
+    background-color: yellowgreen;
+}
+#b12{
+    width: 200px;
+    height: 50px;
+    background-color: rgb(19, 45, 102);
+}
+#b111{
+    width: 150px;
+    height: 150px;
+    background-color: blanchedalmond;
+    float: left;
+}
+#b112{
+    width: 50px;
+    height: 150px;
+    background-color: rgb(117, 88, 45);
+    float: left;
+}
+#b21{
+    width: 150px;
+    height: 200px;
+    background-color: rgb(127, 22, 175);
+    float: left;
+}
+#b22{
+    width: 50px;
+    height: 200px;
+    background-color: rgb(80, 22, 107);
+    float: left;
+}
+#b211{
+    width: 150px;
+    height: 50px;
+    background-color: brown;
+}
+#b212{
+    width: 150px;
+    height: 150px;
+    background-color: rgb(105, 9, 57);
+}

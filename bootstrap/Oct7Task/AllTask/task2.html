@@ -1,0 +1,54 @@
+<html>
+
+<head lang="en">
+    <title>Bootstrap Example</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="../../css/bootstrap.css" rel="stylesheet">
+    <link href="../../css/all.css" rel="stylesheet">
+    <style>
+        .box {
+            height: 40px;
+            width: 40px;
+            border: 2px solid red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container ps-5" style="height:300px;">
+        <div class="row ms-5" style="height:300px;">
+            <!-- <div class="col-sm-4"></div> -->
+            <div class="col-sm-4 mt-5 p-3 bg-secondary mx-auto text-center">
+
+                <div class="card mx-auto" style="width: 18rem;">
+                    <div class="box mx-auto mt-2 rounded-circle text-danger">X</div>
+                    <div class="card-body">
+                        <h5 class="card-title text-danger">Invalid email</h5>
+                        <p class="card-text">This email is already registered, please login.</p>
+                        <a href="#" class="btn text-bg-danger">OK</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-sm-4 mt-5 p-3  text-bg-secondary mx-auto text-center">
+
+                <div class="card mx-auto" style="width: 18rem;">
+                    <div class="box mx-auto mt-2 rounded-circle border-success text-success">X</div>
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Oh yeah!</h5>
+                        <p class="card-text">You have successfully registered and logged in.</p>
+                        <a href="#" class="btn text-bg-success">OK</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-sm-4"></div>
+        </div>
+    </div>
+
+    <script src="../../js/bootstrap.js"></script>
+</body>
+
+</html>

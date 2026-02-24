@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <link rel="stylesheet" href="../../css/bootstrap.css">
+        <link rel="stylesheet" href="../../css/all.css">
+
+        <style>
+        :root {
+            --primary-blue: #007bff; 
+            --light-bg: #f4f7f9;
+            --main-bg: #ffffff;
+            --border-color: #dee2e6;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .form-container {
+            max-width: 450px;
+            width: 100%;
+            background-color: var(--main-bg);
+            border-radius: 15px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .btn-user-type {
+            border-radius: 5px;
+            border: 1px solid var(--border-color);
+            background-color: transparent;
+            color: #495057;
+            padding: 8px 15px;
+            font-weight: 500;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            transition: all 0.2s;
+        }
+
+        .btn-user-type.active, .btn-user-type:hover {
+            background-color: var(--primary-blue);
+            color: #fff;
+            border-color: var(--primary-blue);
+            box-shadow: none;
+        }
+        
+        .input-group-text, .form-control {
+            border: 0;
+            padding-left: 0;
+            font-size: 1.1rem;
+        }
+
+        .input-group-text {
+            background-color: transparent;
+        }
+
+        .form-control:focus {
+            box-shadow: none;
+            border-color: var(--primary-blue);
+        }
+
+        .btn-primary {
+            background-color: var(--primary-blue);
+            border-color: var(--primary-blue);
+            font-weight: 600;
+            padding: 12px 0;
+            border-radius: 8px;
+            transition: background-color 0.2s;
+        }
+        
+        .btn-primary:hover {
+            background-color: #0069d9;
+            border-color: #0069d9;
+        }
+    </style>
+    </head>
+    <body>
+
+        <div class="form-container">
+            <h3 class="text-center mb-4 fw-bold">What type of user are you?</h3>
+
+            <div class="mb-5">
+                <button type="button" class="btn btn-user-type active">New
+                    bee</button>
+                <button type="button" class="btn btn-user-type">Average</button>
+                <br>
+                <button type="button" class="btn btn-user-type">Master</button>
+            </div>
+
+            <form>
+                <div class="input-group rounded-top border border-1 px-3 py-1">
+                    <input type="text" class="form-control"
+                        placeholder="Full name">
+                    <span class="input-group-text"><i
+                            class="fa-solid fa-user"></i></span>
+                </div>
+
+                <div class=" input-group border border-1 px-3 py-1">
+                    <input type="email" class="form-control"
+                        placeholder="Email">
+                </div>
+
+                <div
+                    class="mb-4 input-group rounded-bottom border border-1 px-3 py-1">
+                    <input type="password" class="form-control"
+                        placeholder="Password">
+                    <span class="input-group-text"><i
+                            class="fa-solid fa-eye"></i></span>
+                </div>
+
+                <div class="form-check mb-4">
+                    <input class="form-check-input" type="checkbox" value
+                        id="flexCheckDefault">
+                    <label class="form-check-label" for="flexCheckDefault">
+                        I agree all statements in <a href="#"
+                            class="text-decoration-none fw-bold"
+                            style="color: var(--primary-blue);">Terms of
+                            service</a>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 mb-4">Create
+                    account</button>
+
+                <p class="text-center text-muted">
+                    Already have an account?
+                    <a href="#" class="text-decoration-none fw-bold"
+                        style="color: var(--primary-blue);">Log in</a>
+                </p>
+            </form>
+        </div>
+
+        <script src="../../js/bootstrap.js"></script>
+
+    </body>
+</html>

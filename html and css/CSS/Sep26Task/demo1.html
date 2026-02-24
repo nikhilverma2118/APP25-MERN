@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background: rgba(0, 0, 0, .7)
+        }
+
+        :root {
+            --color1: #ff3d00;
+            --color2: orange;
+        }
+
+        .bg-mycolor {
+            background: linear-gradient(45deg, var(--color1), var(--color2));
+
+        }
+
+        #outer {
+            min-height: 400px;
+            width: 1000px;
+            background: white;
+            margin: 150px auto;
+            position:relative;
+
+        }
+
+        #top {
+            height: 100px;
+            width: 1000px;
+            background: conic-gradient(var(--color1), var(--color2), yellow, green, var(--color1));
+            text-align: center;
+            line-height: 100px;
+            font-size: 50px;
+            font-weight: bold;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        #bottom {
+            height: 500px;
+            width: 1000px;
+        }
+
+        .b {
+            height: 500px;
+            width: 500px;
+            float: left;
+            padding-left: 30px;
+            box-sizing: border-box;
+        }
+
+        .x {
+            background: linear-gradient(rgba(0, 0, 0, .4)), url(../image/slider1.jpg);
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+
+        }
+
+        .txt {
+            width: 90%;
+            height: 50px;
+            margin-bottom: 18px;
+            border: none;
+            border-radius: 10px;
+            background-color: aliceblue;
+            padding-left: 10px;
+            box-sizing: border-box;
+        }
+        :focus{
+            outline: none;
+        }
+
+        .txta {
+            width: 90%;
+            height: 160px;
+            resize: none;
+            margin-bottom: 18px;
+            border: none;
+            border-radius: 10px;
+            background-color: aliceblue;
+            padding: 10px 10px;
+            box-sizing: border-box;
+        }
+        .btn{
+            height: 50px;
+            width:90%;
+            border: none;
+            border-radius: 10px;
+            background:linear-gradient(40deg,var(--color1),var(--color2)) ;
+        }
+        .b1{
+            width: 390px;
+            height: 390px;
+            margin: 50px 20px;
+            background:rgba(255, 255, 255, .4);
+            backdrop-filter: blur(15px);
+            padding: 70px;
+            box-sizing: border-box;
+            font-size: 20px;
+        }
+        .b1 b{
+            color: var(--color2);
+        }
+        .animate{
+            width:50px;
+            height: 50px;
+            background:rgba(0, 0, 0, .04) ;
+            box-shadow: 2px 2px 10px rgba(173, 251, 113, 0.5) inset,-2px -2px 10px rgba(96, 232, 248, 0.5) inset;
+            margin: 5px;
+            line-height: 50px;
+            text-align: center;
+            border-radius: 50%;
+            position: absolute;
+            top: -65px;
+            animation:abc 8s linear infinite ;
+            color: white;
+        }
+        @keyframes abc{
+            0%{
+                top:-65px;
+                left:0%; 
+                transform: rotate(0deg);   
+            }
+            25%{
+                top:-65px;
+                left:100%;
+                transform:rotate(360deg); 
+            }
+            50%{
+                top:100%;
+                left:100%;
+                transform:rotate(-360deg); 
+            }
+            75%{
+                top:100%;
+                left:-65px;
+                transform:rotate(360deg); 
+            }
+            100%{
+                top:-65px;
+                left:-65px;
+                transform:rotate(360deg); 
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+        
+        <div id="top">Welcome to Code helper</div>
+        <div id="bottom">
+            <div class="b x">
+                <div class="b1">
+                    <b>Call Us</b> <br>
+                    35353590295, 5259242492 <br><br>
+                    <b>Mail Us</b> <br>
+                    nsdsdfj@gmail.com <br><br>
+                    <b>Address</b> <br>
+                    float no 6454 vikash nagar , 226022
+                </div>
+            </div>
+            <div class="b">
+                <input type="text" class="txt" placeholder="Name..."> <br>
+                <input type="email" class="txt" placeholder="Email..."> <br>
+                <input type="number" class="txt" placeholder="Mobile No..."> <br>
+                <textarea class="txta" placeholder="Message..."></textarea> <br>
+                <button class="btn">Sve</button>
+            </div>
+        </div>
+
+        <div class="animate">
+            TP
+        </div>
+
+    </div>
+</body>
+
+</html>

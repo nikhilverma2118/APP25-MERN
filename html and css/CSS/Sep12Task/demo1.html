@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .outer{
+            width:400px;
+            min-height: 450px;
+            border-radius: 10px;
+            border: 1px solid transparent;
+            position: absolute;
+            top: 50px;
+            right: -350px;
+            transition: all 1s;
+
+        }
+        .outer:hover{
+            right: 0px;
+            transition: all 1s;
+        }
+        #left{
+            width: 50px;
+            min-height: 300px;
+            background-color: black;
+            color:white;
+            border-radius: 10px 0 0 10px;
+            writing-mode: vertical-lr;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 75px 0;
+            padding-top: 38px;
+            box-sizing: border-box;
+            float: left;
+        }
+        #right{
+            min-height: 450px;
+            width: 350px;
+            box-shadow:0px 0px 30px black inset ;
+            background-color: white;
+            float: left;
+            border-radius: 10px;
+            padding: 40px;
+            box-sizing: border-box;
+        }
+        .t{
+            height: 45px;
+            width: 100%;
+            padding-left:10px;
+            box-sizing: border-box;
+            border: none;
+            background-color: #e1e1e1;
+            border-bottom: 3px solid orange;
+            margin-bottom: 3px;
+            font-size:22px;
+        }
+        .ta{
+            height: 65px;
+            width: 100%;
+            resize: none;
+
+        }
+        .btn{
+            height: 45px;
+            width:100%;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="outer">
+        <div id="left">CONTACT US</div>
+        <div id="right">
+            <h2>
+                Contact us
+
+            </h2>
+            Name : <br>
+            <input class="t" type="text"> <br>
+            Email : <br>
+            <input class="t" type="email"> <br>
+            Mobile Number : <br>
+            <input class="t" type="number"> <br>
+            Message : <br>
+            <textarea class="ta">
+
+            </textarea><br>
+            <button class="btn">SUBMIT</button>
+        </div>
+    </div>
+</body>
+</html>

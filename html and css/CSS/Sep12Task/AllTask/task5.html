@@ -1,0 +1,107 @@
+<html>
+
+<head>
+    <style>
+        body {
+            background: #e6e6e6;
+        }
+        
+        #outer {
+            height: 400px;
+            width: 500px;
+            background: white;
+            margin: 100px auto;
+            border-radius: 3px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        
+        .rw {
+            font-weight: bold;
+            font-size: 25px;
+            text-align: center;
+        }
+        
+        .txt {
+            min-height: 40px;
+            width: 100%;
+            border: 1px solid #e8e8e8;
+            box-shadow: 0px 0px 6px 1px rgba(255, 255, 250, .6);
+            margin-bottom: 10px;
+            border-radius: 4px;
+            background: #e8e8e8;
+        }
+        
+        .txt:hover {
+            box-shadow: 0px 0px 6px 1px grey;
+        }
+        
+         ::placeholder {
+            padding: 10px;
+            box-sizing: border-box;
+            color: grey;
+        }
+        
+        .btn {
+            width: 98%;
+            height: 30px;
+            text-align: center;
+            color: white;
+            background: black;
+            border: none;
+            font-weight: bold;
+            border-radius: 20px;
+        }
+        
+        .a {
+            min-height: 40px;
+            width: 100%;
+        }
+        
+        .a1 {
+            min-height: 40px;
+            width: 48%;
+            float: left;
+            margin-left: px;
+        }
+        
+        .a2 {
+            min-height: 40px;
+            width: 48%;
+            float: left;
+            margin-left: 16px;
+        }
+        
+        .txt1 {
+            min-height: 90px;
+            width: 100%;
+            margin-bottom: 20px;
+            resize: none;
+            border: 1px solid #e8e8e8;
+            box-shadow: 0px 0px 6px 1px rgba(255, 255, 250, .6);
+            border-radius: 4px;
+            background: #e8e8e8;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+        <div class="rw">Contact Us</div><br/>
+        <div>
+            <label><input class="txt" type="text" placeholder="Enter Your Name"/></label>
+        </div>
+        <div class="a">
+            <div class="a1"> <label><input class="txt" type="text" placeholder="Enter Your Email"/></label></div>
+            <div class="a2"> <label><input class="txt" type="text" placeholder="Enter Your Phone"/></label></div>
+        </div>
+        <div>
+            <label><input class="txt" type="text" placeholder="Please choses"/></label>
+        </div>
+        <div>
+            <textarea class="txt1" placeholder="Your message here..."></textarea>
+        </div><button class="btn">Submit</button>
+    </div>
+</body>
+
+</html>

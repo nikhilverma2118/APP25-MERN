@@ -1,0 +1,80 @@
+<html>
+
+<head>
+    <style>
+        #outer {
+            height: 350px;
+            width: 431px;
+            margin: 100px auto;
+            box-sizing: border-box;
+            border: none;
+            border-right: 1px solid black;
+        }
+        
+        #col1 {
+            min-height: 350px;
+            width: 250px;
+            float: left;
+            background: url("../26_08_2025/image/lo.png");
+            background-size: cover;
+        }
+        
+        #col2 {
+            min-height: 300px;
+            width: 180px;
+            float: left;
+            padding: 20px;
+            box-sizing: border-box;
+            padding-right: none;
+        }
+        
+        .r {
+            font-weight: bold;
+            font-size: 25px;
+            margin-bottom: 10px;
+        }
+        
+        .txt {
+            height: 35px;
+            width: 100%;
+            border: none;
+            border-bottom: 1px solid black;
+            margin-bottom: 10px;
+        }
+        
+         ::placeholder {
+            color: rgb(198, 190, 190);
+        }
+        
+        .btn {
+            width: 100px;
+            height: 24px;
+            border-radius: 20px;
+            border: none;
+            color: white;
+            background: red;
+            text-align: center6;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+        <div id="col1">
+
+        </div>
+        <div id="col2">
+            <div class="r">Contact Us</div>
+            <div>
+                <label>Name<br/><input class="txt" type="text" placeholder="Name.."/></label><br/>
+                <label>Email<br/><input class="txt" type="text" placeholder="Email address.."/></label><br/>
+                <label>Phone<br/><input class="txt" type="text" placeholder="Phone Number.."/></label><br/>
+                <label>Message<br/><input class="txt" type="text" placeholder="Questions/Comments.."/></label><br/>
+                <button class="btn">Send</button>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

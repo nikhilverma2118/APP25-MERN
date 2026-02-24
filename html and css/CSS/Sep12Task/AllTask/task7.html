@@ -1,0 +1,107 @@
+<html>
+
+<head>
+    <style>
+        body {
+            background: linear-gradient(45deg, rgb(131, 213, 244), rgb(76, 29, 180), rgb(203, 118, 155));
+        }
+        
+        #outer {
+            height: 400px;
+            width: 500px;
+            background: white;
+            margin: 100px auto;
+            border-radius: 3px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        
+        .rw {
+            font-size: 30px;
+            text-align: center;
+        }
+        
+        .txt {
+            min-height: 40px;
+            width: 100%;
+            border: 1px solid #e8e8e8;
+            box-shadow: 0px 0px 6px 1px rgba(255, 255, 250, .6);
+            margin-bottom: 20px;
+            border-radius: 4px;
+            background: #e8e8e8;
+        }
+        
+        .txt:hover {
+            box-shadow: 0px 0px 6px 1px grey;
+        }
+        
+         ::placeholder {
+            padding: 10px;
+            box-sizing: border-box;
+            color: white;
+            text-align: center;
+            background: blue;
+        }
+        
+        .btn {
+            width: 98%;
+            height: 35px;
+            text-align: center;
+            color: white;
+            background: black;
+            border: none;
+            font-weight: bold;
+            border-radius: 2px;
+        }
+        
+        .a {
+            min-height: 40px;
+            width: 100%;
+        }
+        
+        .a1 {
+            min-height: 40px;
+            width: 48%;
+            float: left;
+            margin-left: px;
+        }
+        
+        .a2 {
+            min-height: 40px;
+            width: 48%;
+            float: left;
+            margin-left: 16px;
+        }
+        
+        .txt1 {
+            min-height: 90px;
+            width: 100%;
+            margin-bottom: 20px;
+            resize: none;
+            border: 1px solid #e8e8e8;
+            box-shadow: 0px 0px 6px 1px rgba(255, 255, 250, .6);
+            border-radius: 4px;
+            background: #e8e8e8;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+        <div class="rw">Sign in with</div><br/>
+
+        <div class="a">
+            <div class="a1"> <label><input class="txt" type="text" placeholder="Facebook"/></label></div>
+            <div class="a2"> <label><input class="txt" type="text" placeholder="Google"/></label></div>
+        </div>
+        <div>
+            <label>Username<br/><input class="txt" type="text"/></label>
+            <label>Password <font color="grey"><u>forgot?</u></font><br/><input class="txt" type="text"/></label>
+        </div>
+        <div>
+
+        </div><button class="btn">Sign In</button>
+    </div>
+</body>
+
+</html>

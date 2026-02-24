@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .outer{
+            width: 1200px;
+            min-height: 500px;
+           margin: 0px auto;
+        }
+        .header{
+            width: 1200px;
+            height: 50px;
+        }
+        .profile{
+            width: 500px;
+            height: 50px;
+            float: left;
+            line-height: 50px;
+            text-align:center;
+            font-weight: bold;
+            color: #069794;
+        }
+        .contact{
+            width: 700px;
+            height: 50px;
+            float: left;
+            padding-left: 20px;
+            line-height: 50px;
+            box-sizing: border-box;
+        }
+        .contact span{
+            margin-left: 30px;
+        }
+        nav{
+            width: 1200px;
+            height: 40px;
+            background: #069794;
+            color: white;
+        }
+        .a{
+            width: 700px;
+            height: 40px;
+            float: left;
+            
+        }
+        .b{
+            width: 500px;
+            height: 40px;
+            float: left;
+            line-height: 40px;
+            text-align: center;
+        }
+        .a ul{
+            list-style-type: none;
+            padding-left: 150px;
+            box-sizing: border-box;
+        }
+        .a ul li{
+            width: 80px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            float: left;
+            margin-left: 10px;
+            transform: translateY(-10px);
+        }
+        .a ul a{
+            color: white;
+            text-decoration: none;
+        }
+        .slider{
+            width: 1200px;
+            height: 500px;
+            background:linear-gradient(rgba(0,0,0,.6)),url(../../image/slider1.jpg);
+            background-size: cover;
+            background-repeat:no-repeat ;
+            position: relative;
+        }
+        .sliderinner{
+            width:600px;
+            height: 300px;
+           color: white;
+            position:absolute;
+            top: 20%;
+            left: 5%;
+            display: flex;
+           padding-left: 10%;
+           box-sizing: border-box;
+            justify-content: center;
+            flex-direction: column;
+        }
+        .sliderinner button{
+            width: 120px;
+            padding: 3px 25px;
+            box-sizing: border-box;
+            border: none;
+            background-color: red;
+            margin-top: 20px;
+           color: white;
+
+        }
+        .experiance{
+            width: 1200px;
+            height: 400px;
+            
+        }
+        .head{
+            width: 1200px;
+            height: 50px;
+            line-height: 50px;
+            text-align: center;
+            transform: translateY(30px);
+            font-weight: bold;
+        }
+        .head span{
+            
+            padding: 5px 15px;
+            border-bottom: 2px solid black;
+        }
+        .foot{
+            width: 1200px;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+         .foota{
+            width: 380px;
+            height: 320px;
+            float: left;
+            margin: 5px;
+            display: flex;
+            justify-content: center;
+            align-items:center;
+            flex-direction: column;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="outer">
+
+            <div class="header">
+                <div class="profile">
+                    CANJO
+                </div>
+                <div class="contact">
+                    <span>Exampe1</span>
+                    <span>Example2</span>
+                    <span>Example3</span>
+                </div>
+            </div>
+
+            <nav>
+                <div class="a">
+                    <ul>
+                        <a href="#"><li>HOME</li></a>
+                        <a href="#"><li>ABOUT</li></a>
+                        <a href="#"><li>SERVICES</li></a>
+                        <a href="#"><li>GALLERY</li></a>
+                        <a href="#"><li>CONTACT</li></a>
+                        <a href="#"><li>LOGIN</li></a>
+                    </ul>
+                </div>
+                <div class="b">
+                    @xyzgmail.com
+                </div>
+            </nav>
+
+            <div class="slider">
+                <div class="sliderinner">
+                    <div style="font-size: 30px; font-weight: bold;">Experts in Heart Health</div>
+                    <div>Lorem ipsum dolor sit amet.Lorem ipsum dolor sit amet.</div>
+                    <button>About me</button>
+                </div>
+            </div>
+
+            <div class="experiance">
+                <div class="head"><span>Expplore Services</span></div>
+                <div class="foot">
+                    <div class="foota">
+                        <img src="../../image/img5.jpeg" alt="">
+                        <p>Example1</p>
+                    </div>
+                    <div class="foota">
+                        <img src="../../image/img3.jpeg" alt="">
+                        <p>Example1</p>
+                    </div>
+                    <div class="foota">
+                        <img src="../../image/img4.jpeg" alt="">
+                        <p>Example1</p>
+                    </div>
+                    
+                </div>
+            </div>
+
+    </div>
+</body>
+</html>

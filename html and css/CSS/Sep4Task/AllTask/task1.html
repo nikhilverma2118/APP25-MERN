@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #outer {
+            width: 600px;
+            height: 600px;
+            background-color: aqua;
+        }
+        .inn1, .inn3 {
+            width: 100px;
+            height: 600px;
+            background-color: rgb(128, 255, 0);
+            float: left;
+        }
+        .inn2 {
+            width: 400px;
+            height: 600px;
+            background-color: rgb(17, 29, 5);
+            float: left;
+        }
+        .a {
+            width: 400px;
+            height: 100px;
+            background-color: red;
+        }
+        .b {
+            width: 400px;
+            height: 400px;
+            background-color: rgb(72, 8, 8);
+        }
+        .b1 {
+            width: 400px;
+            height: 133.3px;
+            background-color: rgb(203, 230, 45);
+        }
+        .b1_a {
+            width: 130px;
+            height: 133.3px;
+            background-color: rgb(18, 21, 2);
+            float: left;
+        }
+        .b1_b {
+            width: 270px;
+            height: 133.3px;
+            background-color:rgb(224, 228, 230);
+            float: left;
+        }
+        .b2_a {
+            width: 130px;
+            height: 133.3px;
+            background-color: rgb(224, 228, 230);
+            float: left;
+        }
+        .b2_b {
+            width: 140px;
+            height: 133.3px;
+            background-color: rgb(25, 158, 225);
+            float: left;
+        }
+        .b2_b_a {
+            width: 140px;
+            height: 66.8px;
+            background-color: rgb(165, 225, 25);
+        }
+
+        .b2_b_a_1 {
+            width: 70px;
+            height: 66.8px;
+            background-color: rgb(115, 25, 225);
+        }
+        .b2_b_b_1 {
+            width: 70px;
+            height: 66.8px;
+            background-color: rgb(17, 196, 240);
+        }
+
+        .b2_b_b {
+            width: 140px;
+            height: 66.8px;
+            background-color: rgb(225, 68, 25);
+        }
+
+
+        .b2_c {
+            width: 130px;
+            height: 133.3px;
+            background-color: rgb(224, 228, 230);
+            float: left;
+        }
+    </style>
+</head>
+<body>
+    <div id="outer">
+        <div class="inn1"></div>
+        <div class="inn2">
+            <div class="a"></div>
+            <div class="b">
+                <div class="b1">
+                    <div class="b1_a"></div>
+                    <div class="b1_b"></div>
+                </div>
+                <div class="b1">
+                    <div class="b2_a"></div>
+                    <div class="b2_b">
+                        <div class="b2_b_a">
+                            <div class="b2_b_a_1"></div>
+                            <div class="b2_b_a_2"></div>
+                        </div>
+                        <div class="b2_b_b">
+                            <div class="b2_b_b_1"></div>
+                            <div class="b2_b_b_2"></div>
+                        </div>
+                    </div>
+                    <div class="b2_c"></div>
+                </div>
+                <div class="b1">
+                    <div class="b1_b"></div>
+                    <div class="b1_a"></div>
+                </div>
+            </div>
+            <div class="a"></div>
+        </div>
+        <div class="inn3"></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <title>Document</title>
+    <style>
+        .outerbox {
+            min-height: 400px;
+        }
+
+        .form {
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="row outerbox mx-auto w-50">
+            <div class="form mx-auto border border-info rounded p-2 my-4 w-75">
+                <h2 class="text-center">Register <span class="text-info">Form</span> </h2>
+                <div class="row p-1">
+
+                    <div class="input-group my-2 flex-nowrap">
+                        <input id="ipt1" type="text" class="form-control" placeholder="Username">
+                    </div>
+
+                    <div class="input-group my-2 flex-nowrap">
+                        <input id="ipt2" type="email" class="form-control" placeholder="email">
+                    </div>
+
+                    <div class="input-group my-2 flex-nowrap">
+                        <input id="ipt3" type="password" class="form-control" placeholder="password">
+                    </div>
+
+                    <div class="input-group my-2 flex-nowrap">
+                        <button type="button" onclick={submit()} class="btn border border-info w-100">Submit</button>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="row w-50 mx-auto">
+            <table class="table ">
+                <thead class="table-dark">
+                    <tr>
+                        <th>S.N.</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Password</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="setData">
+
+                </tbody>
+            </table>
+        </div>
+
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Update Now</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row p-1">
+
+                            <div class="input-group my-2 flex-nowrap">
+                                <input id="edit1" type="text" class="form-control" placeholder="Username">
+                            </div>
+
+                            <div class="input-group my-2 flex-nowrap">
+                                <input id="edit2" type="email" class="form-control" placeholder="email">
+                            </div>
+
+                            <div class="input-group my-2 flex-nowrap">
+                                <input id="edit3" type="password" class="form-control" placeholder="password">
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" onclick={updateData()} class="btn border border-success">Update</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <script>
+        let myData = []
+        function submit() {
+            let name = document.querySelector("#ipt1").value
+            let email = document.querySelector("#ipt2").value
+            let password = document.querySelector("#ipt3").value
+            myData.push({ name, email, password });
+
+            name = document.querySelector("#ipt1").value = ""
+            email = document.querySelector("#ipt2").value = ""
+            password = document.querySelector("#ipt3").value = ""
+
+            renderTable()
+        }
+
+        function renderTable() {
+            const data = document.querySelector("#setData")
+            data.innerHTML = myData.map((data, index) =>
+                `<tr>
+                <td>${index + 1}</td>
+                <td>${data.name}</td>
+                <td>${data.email}</td>
+                <td>${data.password}</td>
+                <td>
+                    <button onclick="deleteData(${index})" class="btn btn-danger">Del</button>    
+                    <button onclick="editData(${index})" data-bs-toggle="modal" data-bs-target="#exampleModal" class="btn btn-success">Edit</button>    
+                </td>
+            </tr>`).join("")
+
+        }
+
+        function deleteData(index) {
+            myData.splice(index, 1)
+            renderTable()
+        }
+
+        function editData(index) {
+            localStorage.setItem("editdata", JSON.stringify(index))
+            const nameRef = document.querySelector("#edit1")
+            const emailRef = document.querySelector("#edit2")
+            const passwordRef = document.querySelector("#edit3")
+            nameRef.value=myData[index].name
+            nameRef.value=myData[index].email
+            nameRef.value=myData[index].password
+        }
+
+        function updateData() {
+            const id = JSON.parse(localStorage.getItem("editdata"))
+            const name = document.querySelector("#edit1").value
+            const email = document.querySelector("#edit2").value
+            const password = document.querySelector("#edit3").value
+            const editData = { id, name, email, password }
+            const finaldata = myData[id] = editData
+            renderTable()
+        }
+
+
+
+    </script>
+
+</body>
+
+</html>

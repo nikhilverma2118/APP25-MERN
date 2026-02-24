@@ -1,0 +1,63 @@
+#container{
+    width: 600px;
+    height: 400px;
+    background-color: red;
+}
+#a{
+    width: 600px;
+    height: 200px;
+    background-color: green;
+}
+#b{
+    width: 600px;
+    height: 200px;
+    background-color: yellow;
+}
+#a1{
+    width: 250px;
+    height: 200px;
+    float: left;
+    background-color: greenyellow;
+}
+#a2{
+    width: 100px;
+    height: 200px;
+    float: left;
+    background-color: rgb(94, 15, 197);
+}
+#a3{
+    width: 250px;
+    height: 200px;
+    float: left;
+    background-color: rgb(161, 133, 6);
+}
+#b1{
+    width: 125px;
+    height: 200px;
+    background-color: blueviolet;
+    float: left;
+}
+#b2{
+    width: 125px;
+    height: 200px;
+    background-color: rgb(19, 152, 214);
+    float: left;
+}
+#b3{
+    width: 100px;
+    height: 200px;
+    background-color: rgb(7, 177, 21);
+    float: left;
+}
+#b4{
+    width: 125px;
+    height: 200px;
+    background-color: rgb(221, 7, 107);
+    float: left;
+}
+#b5{
+    width: 125px;
+    height: 200px;
+    background-color: rgb(209, 106, 10);
+    float: left;
+}

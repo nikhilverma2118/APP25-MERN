@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .modal-content {
+            border-radius: 8px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .modal-header {
+            border-bottom: none;
+        }
+
+        .modal-title {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .form-label {
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .input-group-text {
+            background-color: #f1f1f1;
+        }
+
+        .form-control {
+            border-radius: 5px;
+            padding-left: 10px;
+        }
+
+        .invalid-feedback {
+            display: block;
+            color: #e74c3c;
+            font-size: 0.85rem;
+            margin-top: 3px;
+        }
+
+        .btn-signup {
+            background-color: #007bff;
+            color: white;
+            font-weight: 600;
+        }
+
+        .btn-signup:hover {
+            background-color: #0069d9;
+        }
+
+        .btn-cancel {
+            background-color: #6c757d;
+            color: white;
+            font-weight: 600;
+        }
+
+        .btn-cancel:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class=" mt-5">
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#signupModal">
+            Open Signup Form
+        </button>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="signupModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content p-3">
+
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-lock-fill"></i> SIGNUP</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <form>
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label">First Name</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+                                    <input type="text" class="form-control" placeholder="First Name">
+                                </div>
+                                <div class="invalid-feedback"> required.</div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Last Name</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+                                    <input type="text" class="form-control" placeholder="Last Name">
+                                </div>
+                                <div class="invalid-feedback"> required.</div>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email address</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+                                <input type="email" class="form-control" placeholder="Enter email">
+                            </div>
+                            <div class="invalid-feedback"> required.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+                                <input type="password" class="form-control" placeholder="Password">
+                            </div>
+                            <div class="invalid-feedback">required.</div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label">Confirm Password</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+                                <input type="password" class="form-control" placeholder="Confirm Password">
+                            </div>
+                            <div class="invalid-feedback">required.</div>
+                        </div>
+
+                        <div class="d-flex justify-content-end">
+                            <button type="button" class="btn btn-cancel me-2" data-bs-dismiss="modal">CANCEL</button>
+                            <button type="button" class="btn btn-signup">SIGN-UP</button>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../js/bootstrap.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,91 @@
+<html>
+
+<head>
+    <style>
+        #outer {
+            height: 450px;
+            width: 700px;
+            background: linear-gradient(45deg, rgb(50, 172, 220), rgb(5, 74, 101));
+            margin: 100px auto;
+            box-shadow: 0px 0px 20px 5px grey;
+        }
+        
+        .a {
+            min-height: 450px;
+            width: 100px;
+            float: left;
+        }
+        
+        .b {
+            min-height: 450px;
+            width: 500px;
+            float: left;
+            background-color: rgb(85, 85, 222);
+            padding: 50px;
+            box-sizing: border-box;
+            color: white;
+        }
+        
+        .r1 {
+            font-size: 30px;
+            font-weight: bold;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        .txt {
+            width: 100%;
+            height: 40px;
+            border-left: none;
+            border-right: none;
+            border-top: none;
+            color: skyblue;
+            border-bottom-color: skyblue;
+            background: rgb(85, 85, 222);
+        }
+        
+        .btn {
+            width: 150px;
+            text-align: center;
+            border: 2px solid white;
+            height: 40px;
+            color: white;
+            font-weight: bold;
+            background: rgb(85, 85, 222);
+        }
+        
+         ::placeholder {
+            color: skyblue;
+        }
+        
+        .txt:hover {
+            border-bottom-color: yellow;
+            transition: all 1s;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+        <div class="a"></div>
+        <div class="b">
+            <div class="r1"> CONTACT US</div>
+            <div>
+                <p style="text-align:center;color:#e8e8e8;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis ipsam dignissimos maxime.</p>
+            </div>
+            <div>
+                <label>
+                <input type="text" class="txt" placeholder="Your Name"/>
+            </label><br/> <br/> <label>
+                <input type="text" class="txt" placeholder="Your Email"/>
+            </label><br/> <br/> <label>
+                <input type="text" class="txt" placeholder="Your Message"/>
+            </label><br/> <br/><br/>
+                <div style="text-align:center;"><button class="btn">SUBMIT &rArr;</button></div>
+            </div>
+        </div>
+        <div class="a"></div>
+    </div>
+</body>
+
+</html>

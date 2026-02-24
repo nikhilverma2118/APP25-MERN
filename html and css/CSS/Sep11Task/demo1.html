@@ -1,0 +1,121 @@
+<!--
+gradient color:- 
+            background:
+                    linear-gradiend
+                    repeating-linear-gradient :- ismey % deyna padeyga nahi to ye linear gradient ki terha kam kereyga 
+                    radial-gradient :- (circle at % %) ye deyna padeyga to point change ho jayega 
+                    repeating-radial-gradient
+                    conic-gradient
+                    repeating-conic-gradient
+
+=> in property ko any browser per run keraney key leye 
+opera -> (-o-property name)
+mozila -> (-moz-property name)
+pro browser key leye  -> (-webkit-property name)
+
+
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background: linear-gradient(red, orange, yellow);
+        }
+
+        div {
+            width: 200px;
+            height: 200px;
+            border: 2px solid black;
+            float: left;
+            margin: 2px;
+        }
+
+        .a1 {
+            background: linear-gradient(red, yellow, blue);
+        }
+
+        .a2 {
+            background: linear-gradient(to left,#e100ff, yellow , #1df016 );
+        }
+
+        .a3 {
+            background: linear-gradient(to right,#e100ff, yellow , #1df016 );
+        }
+
+        .a4 {
+            background: linear-gradient(45deg,#e100ff, yellow , #1df016 );
+        }
+
+        .a5 {
+            background: linear-gradient(60deg,#e100ff, yellow , #1df016 );
+        }
+
+        .a6 {
+            background: repeating-linear-gradient(red 5%, yellow 10%, blue 15%);
+        }
+
+        .a7 {
+            background: repeating-linear-gradient(45deg, #00ffb3 10%, #328eff 20%, #ff007b 35%);
+        }
+
+        .a8 {
+            background: radial-gradient(plum, peru, #1ee449, yellow);
+        }
+
+        .a9 {
+            background: radial-gradient(circle, plum, peru, purple, yellow);
+        }
+
+        .a10 {
+
+            background: radial-gradient(circle at 0% 0%, #e40ee4, #3fcd57, purple, #51a8fa);
+        }
+
+        .a11 {
+            background: repeating-radial-gradient(circle at 100% 100%, #e40ee4 10%,  #3fcd57 20%, purple 30%, #51a8fa 40%);
+        }
+
+        .a12 {
+            background: conic-gradient(red,yellow,lightgreen,pink);
+        }
+
+        .a13 {
+            background: conic-gradient(red,yellow,lightgreen,red);
+        }
+
+        .a14 {
+             background: repeating-conic-gradient(red 10deg,#5ba8eb 20deg,#70c370 30deg,#40ff00 40deg);
+        }
+
+        .a15 {
+            background: repeating-conic-gradient(red 10deg,#5ba8eb 20deg,#70c370 30deg,red 40deg);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="a1"></div>
+    <div class="a2"></div>
+    <div class="a3"></div>
+    <div class="a4"></div>
+    <div class="a5"></div>
+    <div class="a6"></div>
+    <div class="a7"></div>
+    <div class="a8"></div>
+    <div class="a9"></div>
+    <div class="a10"></div>
+    <div class="a11"></div>
+    <div class="a12"></div>
+    <div class="a13"></div>
+    <div class="a14"></div>
+    <div class="a15"></div>
+</body>
+
+</html>

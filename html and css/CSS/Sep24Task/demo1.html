@@ -1,0 +1,155 @@
+<!--
+transform style key barey mey padhna hai 
+selector:-
+        tag
+        id
+        class
+        descendant
+        universal
+        group
+        attribute
+....................................................
+:-use of Attribute selector:-
+                        syntax:-tagname[attribute="value"]
+                        ex:-<input type="text"/>
+                            <input type="email"/>
+                            <input type="text" class="abc"/>
+                            <img src="abc"/>
+                            <div class="a"></div>
+                        input[type="text"] :- jinkey input type text hongey wo input select hongey
+                        img[src="abc"] :- image tag mey jinki src="abc"
+                        div[class] :- jitney div mey class hongey wo select hongey
+       start with       input[type^="t"]:-jinkey type t sey start hongey only wahi input tag select hongey
+        end with        img[src$=".jpg"]:-jinkey src ki value .jpg sey end hoga wahi select hoga        
+    contain with        img[src*="y"]:-jitney img tag mey src ki value y hogi wahi select hoga        
+........................................................................................
+direct child selector :- 
+                    <div id="outer">
+                        <p>this is para 1</p>
+                        <p>this is para 2</p>
+                        <div id="inner">
+                            <p>this is para 3</p>
+                            <p>this is para 4</p>
+                        </div>
+                        <p>this is para 5</p>
+                    </div>
+
+                    #outer > p :- select hongey p1,p2,p5 jo outer key direct selector hongey
+                    #inner > p :- select hongey p3,p4 jo outer key direct selector hongey
+................................................................................................................
+use of adjacent sibling (+) ,all sibling (~)  :- 
+                                        <div>
+                                        <p>this is para 1</p>
+                                        <p>this is para 2</p>
+                                        <p>this is para 3</p>
+                                        <p>this is para 4</p>
+                                        <div id="inner">
+                                            <p>this is para 3</p>
+                                            <p>this is para 4</p>
+                                        </div>
+                                        </div>
+
+                                        div + p :- division key just bad jo p tag hai wo select hoga 
+                                        div ~ p :- select honge p1,p2,p3,p4 chid waley naahi select hongey 
+..................................................................................................
+PSEUDO CLASSES :-
+:visited(jis per click kerney key bad kewal us ka color chnage hoga  ):-a:visited{color="green"}
+:active(isper jaysey click kereynge turant dekheyga phir gayab ho jayega ):-a:active{color:="yellow"}
+:link (anqure ka color change kerney key leye ) :-a:link{color="red"}
+:hover
+:focus
+:checked
+:disabled
+:first-child
+:last-child
+:nth-child(n)
+:nth-child(odd):-wo sab td select ho jaye jo odd position per ho
+:nth-child(even):-wo sab td select ho jaye jo even position per ho
+..............................................
+Pseudo Element :-
+            ::placeholder
+            ::after
+            ::before
+            ::selection
+            ::first-line
+            ::first-letter
+
+
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1,
+        p {
+            width: 400px;
+            margin: 0;
+            padding: 10px;
+
+        }
+
+        h1 {
+            background-color: black;
+            color: aliceblue;
+            padding: 10px;
+            border-bottom: 2px solid white;
+        }
+
+        p {
+            background-color: #babaad;
+            display: none;
+        }
+
+        h1:hover+p {
+            display: block;
+            transition: all 1s;
+        }
+
+        .image {
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(rgba(0, 0, 0, .7)), url(../image/about2.jpg);
+            transition: all 1s;
+
+        }
+
+        h2 {
+            color: white;
+            padding: 20px;
+            width: 260px;
+            transform: translateY(-50px);
+            text-align: center;
+            border: 2px double;
+            display: none;
+            
+        }
+
+        .image:hover+h2 {
+            display: block;
+            transform: translateY(-200px);
+            transition: all 1s;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Summer Training</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, ad.</p>
+    <h1>Winter Training</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, ad.</p>
+    <h1>Apprenticeship</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, ad.</p> <br>
+
+    <div class="image">
+
+    </div>
+    <h2>heading 1</h2>
+</body>
+
+</html>

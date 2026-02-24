@@ -1,0 +1,54 @@
+<!--
+    media Query:-
+        syntax:-
+                @media screen and (min-width:value)
+                @media screen and (mix-width:value)
+                @media screen and (min-width:value) and (max-width:value)
+                @media screen and (orientation:portrait)
+                @media (prefers-color-schema:dark)
+                @media (prefers-color-schema:light)
+        ex :- 
+            @media screen and (min-width:400px){
+                selector{
+                    property:value;
+                }
+            }
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-size: 100px;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            line-height: 500px;
+            background-color: yellow;
+            transition: all 1s;
+        }
+        @media screen and (max-width:1000px){
+            body{
+                background:purple;
+                color: orange;
+                font-size: 120px ;
+                transition: 1s;
+            }
+        }
+
+        @media screen and (max-width:500px){ /*ye 0 sey 500 tak yellow raheyga aur 500 key bad red ho jayega */
+            body{
+                background: red;
+                font-size: 50px;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    Techpile
+</body>
+</html>

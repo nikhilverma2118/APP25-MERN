@@ -1,0 +1,121 @@
+#container{
+    width: 800px;
+    height: 400px;
+    background-color: red;
+}
+#a{
+    width: 100px;
+    height: 400px;
+    background-color: blue;
+    float: left;
+}
+#b{
+    width: 100px;
+    height: 400px;
+    background-color: rgb(161, 12, 112);
+    float: left;
+}
+#c{
+    width: 400px;
+    height: 400px;
+    background-color: rgb(221, 20, 87);
+    float: left;
+}
+#d{
+    width: 100px;
+    height: 400px;
+    background-color: rgb(12, 145, 134);
+    float: left;
+}
+#e{
+    width: 100px;
+    height: 400px;
+    background-color: rgb(161, 152, 16);
+    float: left;
+}
+#a1,#b2,#d1,#e2{
+    width: 100px;
+    height: 200px;
+    background-color: rgb(62, 6, 136);
+}
+#a2,#b1,#d2,#e1{
+    width: 100px;
+    height: 200px;
+    background-color: rgb(15, 199, 86);
+}
+
+#c1{
+    width: 400px;
+    height: 100px;
+    background-color: red;
+}
+#c2{
+    width: 400px;
+    height: 200px;
+    background-color: rgb(0, 3, 124);
+}
+#c3{
+    width: 400px;
+    height: 100px;
+    background-color: rgb(13, 152, 156);
+}
+#c11{
+    width: 200px;
+    height: 100px;
+    background-color: green;
+    float: left;
+}
+#c12{
+    width: 200px;
+    height: 100px;
+    background-color: rgb(172, 5, 122);
+    float: left;
+}
+#c31{
+    width: 200px;
+    height: 100px;
+    float: left;
+    background-color: yellow;
+}
+#c32{
+    width: 200px;
+    height: 100px;
+    float: left;
+    background-color: rgb(6, 140, 163);
+}
+#c21{
+    width: 75px;
+    height: 200px;
+    background-color: rgb(145, 39, 75);
+    float: left;
+}
+#c22{
+    width: 250px;
+    height: 200px;
+    background-color: rgb(14, 206, 174);
+    float: left;
+}
+#c23{
+    width: 75px;
+    height: 200px;
+    background-color: rgb(76, 10, 180);
+    float: left;
+}
+#c221{
+    width: 250px;
+    height:100px;
+    background-color: grey;
+
+}
+#c2211{
+    width: 75px;
+    height: 100px;
+    background-color: rgb(98, 4, 134);
+    float: left;
+}
+#c2212{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(4, 100, 189);
+    float: left;
+}

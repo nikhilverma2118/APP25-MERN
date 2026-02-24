@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .outer {
+            width: 900px;
+            height: 600px;
+            background:linear-gradient(to right, #9fdbef,#b060e4);
+            margin: 0px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .inner {
+            width:655px;
+            height: 550px;
+            margin: 10px auto;
+           
+
+        }
+
+        .inner1 {
+            width: 315px;
+            height: 550px;
+            
+            float: left;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: white;
+            padding-left: 20px;
+            padding-right: 20px;
+            box-sizing: border-box;
+            text-align: center;
+
+        }
+
+        .inner2 {
+            width: 340px;
+            height: 550px;
+            background-color: #ebedf3;
+            float: left;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding-left: 20px;
+            padding-right: 20px;
+            box-sizing: border-box;
+
+        }
+
+        .inner2 input{
+            width:300px;
+            height: 30px;
+            border:none;
+            padding: 5px;
+            box-sizing: border-box;
+            margin-bottom: 40px;
+            
+        }
+
+        button{
+            padding:15px 20px;
+           background-color: blue;
+            border: none;
+            color: white;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="outer">
+        <div class="inner">
+
+            <div class="inner1">
+                <img src="../../image/image.png" width="315px" alt="">
+            </div>
+            <div class="inner2">
+                <h2>
+                    Resistration Form
+                </h2>
+
+                <label>
+                    
+                    <input placeholder="name" type="text">
+                </label>
+
+                <label>
+                    
+                    <input placeholder="email" type="email">
+                </label>
+
+                <label>
+                    
+                    <input placeholder="Categary" type="text">
+                </label>
+
+                <label>
+                    
+                    <input placeholder="Phone " type="number">
+                </label>
+
+                <label>
+                   
+                   <input type="password" placeholder="password">
+                </label>
+
+                <form>
+                    <button>Resistration</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>

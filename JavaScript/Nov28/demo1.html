@@ -1,0 +1,124 @@
+<!-- jeera -->
+<!-- form validation -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="col-sm-4"></div>
+    <div class="col-sm-4 mx-auto main-box p-3 mt-5 border border-gray rounded">
+        <h2 class="text-center mb-4">Form Validation Form</h2>
+        <input id="name" type="text" placeholder="Enter your Name" class="form-control mb-2">
+        <p id="nameError" class="py-1 ps-2 text-danger"></p>
+
+        <input id="email" type="email" placeholder="Enter your email" class="form-control mb-2">
+        <p id="emailError" class="py-1 ps-2 text-danger"></p>
+
+        <input id="password" type="password" placeholder="Enter your Password" class="form-control mb-2">
+        <p id="passwordError" class="py-1 ps-2 text-danger"></p>
+
+        <input id="number" type="number" placeholder="Enter your Mobile Number" class="form-control mb-2">
+        <p id="numberError" class="py-1 ps-2 text-danger"></p>
+
+        <input id="btn" type="submit" onclick="demo()" class="form-control bg-info">
+    </div>
+    <div class="col-sm-4"></div>
+
+    <script>
+        const demo = () => {
+            // input
+            let nameRef = document.getElementById("name");
+            let emailRef = document.getElementById("email");
+            let passwordRef = document.getElementById("password");
+            let numberRef = document.getElementById("number");
+            //error
+            let nameError = document.getElementById("nameError");
+            let emailError = document.getElementById("emailError");
+            let passwordError = document.getElementById("passwordError");
+            let numberError = document.getElementById("numberError");
+            //rest 
+            nameError.innerHTML = ""
+            emailError.innerHTML = ""
+            passwordError.innerHTML = ""
+            numberError.innerHTML = ""
+            let isValid = true;
+            //name validation
+            let nameRegex = /^[A-Za-z]{2,}$/;
+
+            if (nameRef.value.trim() === "") {
+                nameError.innerHTML = "This Field is Required"
+                isValid = false;
+            }
+            else if (nameRef.value.length < 2) {
+                nameError.innerHTML = "min 2 char is Allowed"
+                isValid = false;
+            }
+            else if (nameRef.value.length > 16) {
+                nameError.innerHTML = "  max 16 char is Allowed"
+                isValid = false;
+            }
+            else if (!nameRegex.test(nameRef.value)) {
+                nameError.innerHTML = "only char Allowed"
+                isValid = false;
+            }
+
+            //email validation
+            let emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+            if (emailRef.value.trim() === "") {
+                emailError.innerHTML = "This Field is Required"
+                isValid = false;
+            }
+            else if (emailRef.value.length < 2) {
+                emailError.innerHTML = "min 2 char is Allowed"
+                isValid = false;
+            }
+            else if (!emailRegex.test(emailRef.value)) {
+                emailError.innerHTML = "invalid Email Format"
+                isValid = false;
+            }
+
+            //password validation
+            let passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/;
+            if (passwordRef.value.trim() === "") {
+                passwordError.innerHTML = "This Field is Required"
+                isValid = false;
+            }
+            else if (passwordRef.value.length < 2) {
+                passwordError.innerHTML = "min 2 char is Allowed"
+                isValid = false;
+            }
+            else if (!passwordRegex.test(passwordRef.value)) {
+                passwordError.innerHTML = "Invalid password Format"
+                isValid = false;
+            }
+
+            //mobile validation
+            let mobileRegex = /^[6789]\d{9}$/;
+            if (number.value.trim() === "") {
+                numberError.innerHTML = "This Field is Required"
+                isValid = false;
+            }
+            else if (number.value.length < 2) {
+                numberError.innerHTML = "min 2 char is Allowed"
+                isValid = false;
+            }
+            else if (!mobileRegex.test(number.value)) {
+                numberError.innerHTML = "Invalid mobile number Format"
+                isValid = false;
+            }
+
+            if(isValid){
+                alert("Form Submitted Successfully");
+            }
+
+        }
+    </script>
+</body>
+
+</html>

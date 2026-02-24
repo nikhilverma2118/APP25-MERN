@@ -1,0 +1,101 @@
+<html>
+
+<head>
+    <style>
+        #outer {
+            width: 700px;
+            height: 500px;
+            margin: 100px auto;
+        }
+        
+        .a {
+            height: 500px;
+            width: 100px;
+            float: left;
+            background: url("../26_08_2025/image/r.png");
+            background-size: cover;
+            position: relative;
+        }
+        
+        .b {
+            float: left;
+            height: 500px;
+            width: 600px;
+        }
+        
+        .row {
+            min-height: 280px;
+            width: 600px;
+        }
+        
+        .c1 {
+            min-height: 300px;
+            width: 280px;
+            float: left;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+        
+        .c2 {
+            min-height: 300px;
+            width: 280px;
+            float: left;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+        
+        .a1 {
+            font-size: 10px;
+            font-weight: bold;
+        }
+        
+        .txt {
+            height: 30px;
+            width: 100%;
+            border: 1px solid #e8e8e8;
+            margin-bottom: 20px;
+        }
+        
+        .btn {
+            background: #339d5d;
+            width: 120px;
+            height: 30px;
+            border: none;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+        <div class="a">
+            <div class=""></div>
+        </div>
+        <div class="b">
+            <div class="row">
+                <div class="c1">
+                    <label class="a1">FIRST NAME<font color="red">*</font><br/><input type="text" class="txt"/> </label><br/>
+                    <label class="a1">LAST NAME<font color="red">*</font><br/><input type="text" class="txt"/> </label><br/>
+                    <label class="a1">COMPANY<font color="red">*</font><br/><input type="text" class="txt"/> </label><br/>
+                    <label class="a1">EMAIL<font color="red">*</font><br/><input type="text" class="txt"/> </label><br/>
+                    <label class="a1">PHONE NUMBER<font color="red">*</font><br/><input type="text" class="txt"/> </label>
+                </div>
+                <div class="c2">
+                    <label class="a1">MEAL PREFERENCE<br/><input type="text" class="txt"/> </label><br/>
+                    <label class="a1">PAYMENT MODE<br/>
+                    <br/>
+                    <input type="radio" checked/>Cash
+                    <input type="radio" />Cheque
+                    <input type="radio" />Demand Draf</label><br/>
+                    <br/> <label class="a1">DD/CHEQUE NO.<br/><input type="text" class="txt" /> </label><br/>
+                    <label class="a1">DRAWN ON(BANK NAME)<br/><input type="text" class="txt"/> </label><br/>
+                    <label class="a1">PAYABLE AT<br/><input type="text" class="txt"/> </label><br/>
+
+                </div>
+            </div>
+            <div><button class="btn">SUBMIT</button></div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,114 @@
+<html>
+
+<head>
+    <style>
+        #outer {
+            height: 480px;
+            width: 300px;
+            border: 1px solid black;
+            margin: 100px auto;
+            background-color: grey;
+            border-radius: 10px;
+        }
+        
+        #top {
+            width: 280px;
+            height: 100px;
+            background-color: white;
+            margin: 10px;
+        }
+        
+        #mid {
+            width: 280px;
+            height: 60px;
+            background-color: grey;
+            margin: 10px;
+        }
+        
+        #bottom {
+            width: 280px;
+            height: 230px;
+            background-color: grey;
+        }
+        
+        #m1 {
+            height: 56px;
+            width: 136px;
+            border: 2px solid black;
+            box-sizing: border-box;
+            float: left;
+            margin: 2px;
+            background-color: orange;
+            line-height: 56px;
+            text-align: center;
+        }
+        
+        #m2 {
+            height: 56px;
+            width: 136px;
+            border: 2px solid black;
+            box-sizing: border-box;
+            float: left;
+            background-color: violet;
+            margin: 2px;
+            line-height: 56px;
+            text-align: center;
+        }
+        
+        .row {
+            height: 40px;
+            width: 280px;
+            margin: 10px;
+        }
+        
+        .col {
+            height: 60px;
+            width: 60px;
+            background-color: white;
+            border: 1px solid black;
+            box-sizing: border-box;
+            float: left;
+            margin: 5px;
+            line-height: 60px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+        <div id="top"></div>
+        <div id="mid">
+            <div id="m1">CLEAR</div>
+            <div id="m2">DELETE</div>
+        </div>
+        <div id="bottom">
+            <div class="row">
+                <div class="col">7</div>
+                <div class="col">8</div>
+                <div class="col">9</div>
+                <div class="col">+</div>
+            </div>
+            <div class="row">
+                <div class="col">4</div>
+                <div class="col">5</div>
+                <div class="col">6</div>
+                <div class="col">*</div>
+            </div>
+            <div class="row">
+                <div class="col">1</div>
+                <div class="col">2</div>
+                <div class="col">3</div>
+                <div class="col">-</div>
+            </div>
+            <div class="row">
+                <div class="col">.</div>
+                <div class="col">0</div>
+                <div class="col">=</div>
+                <div class="col">+</div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,377 @@
+<!--
+translate-middle :- issey position property mey midle mey kerney key ley
+g-0,gy-0gx-0 :- gutter clas ka use child key and padding deyney key ley kertey hai  yani row per deyngey to col key ander apply hoga 
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/all.css">
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <title>Document</title>
+    <style>
+        :root {
+            --ocolor: #fcc121;
+            --gcolor: #54b226;
+        }
+
+        .bg-ocolor {
+            background: var(--ocolor) !important;
+        }
+
+        .text-ocolor {
+            color: var(--ocolor) !important;
+        }
+
+        .text-gcolor {
+            color: var(--gcolor) !important;
+        }
+
+        .top1 .fa-brands,
+        .top1 .fa-solid {
+            font-size: 10px !important;
+            border: 1px solid var(--ocolor);
+            color: var(--ocolor);
+            height: 28px;
+            width: 28px;
+            line-height: 28px;
+            transition: .7s;
+        }
+
+        .top1 .fa-brands:hover,
+        .top1 .fa-solid:hover {
+            transform: perspective(200px) rotate3d(1, 1, 1, 30deg);
+            transition: .7s;
+            background: var(--gcolor);
+            color: white;
+        }
+
+        #menu {
+            background: transparent !important;
+        }
+
+        #menu ul li a {
+            color: white;
+        }
+
+        #menu ul li a:hover {
+            color: var(--ocolor);
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid ">
+        <div class="row top1 text-center py-2 bg-light">
+            <div class="col-sm-3">
+                <i class="fa-solid fa-phone-volume"></i>
+                +91-84957394749 | 836748339383
+            </div>
+            <div class="col-sm-3">
+                <i class="fa-solid fa-envelope"></i>
+                nikhil@techpile.in
+            </div>
+            <div class="col-sm-3">
+                An Iso 934734 72364
+            </div>
+            <div class="col-sm-3">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-whatsapp"></i>
+
+            </div>
+        </div>
+
+        <div class="row top2 p-2">
+            <div class="col-sm-10 mx-auto">
+                <div class="row">
+                    <div class="col-sm-3">
+                        <div class="fs-3 ">
+                            <b>10Min <span class="text-success">Zepto <i
+                                        class="fa-solid fa-cart-shopping"></i></span></b>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="input-group">
+                            <input type="search" class="form-control" placeholder="Search...">
+                            <span class="input-group-text bg-success text-light"><i
+                                    class="fa-solid fa-search"></i></span>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <button class="btn bg-success text-light  position-relative">
+                            Card item
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span
+                                class="badge bg-danger position-absolute top-0 start-100 translate-middle box">10</span>
+
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="row menu bg-black">
+            <div class="col-sm-10 mx-auto">
+                <!-- start menu -->
+                <nav class="navbar navbar-expand-lg bg-body-tertiary" id="menu">
+                    <div class="container-fluid">
+                        <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">About Us</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Product</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" aria-disabled="true">Services</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" aria-disabled="true">My Order</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" aria-disabled="true">My Profile</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" aria-disabled="true">Register</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" aria-disabled="true">All Category</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" aria-disabled="true">Photo Gallery</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" aria-disabled="true">Login</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+                <!-- end menu -->
+            </div>
+        </div>
+
+        <div class="row slider">
+            <!--start slider -->
+            <div class="col-sm-10">
+                <img class="img-fluid"
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=2700/layout-engine/2022-05/Group-33704.jpg"
+                    alt="">
+            </div>
+            <!-- end slider -->
+        </div>
+
+        <div class="row categary">
+            <div class="col-sm-4 mx-auto">
+                <img class="img-fluid"
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-07/pharmacy-WEB.jpg"
+                    alt="">
+            </div>
+            <div class="col-sm-4 mx-auto">
+                <img class="img-fluid"
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-07/pharmacy-WEB.jpg"
+                    alt="">
+            </div>
+            <div class="col-sm-4 mx-auto">
+                <img class="img-fluid"
+                    src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-07/pharmacy-WEB.jpg"
+                    alt="">
+            </div>
+        </div>
+
+        <div class="row card1 my-4 mx-auto">
+
+            <!-- card1 -->
+            <div class="card p-2 border-0 shadow mx-2" style="width: 18rem;">
+                <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/84af17fc-39fd-44f8-ab89-69cc2bd6c2a6.png"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title text-center">product 1</h5>
+                </div>
+            </div>
+
+            <!-- card1 -->
+            <div class="card p-2 border-0 shadow mx-2" style="width: 18rem;">
+                <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/84af17fc-39fd-44f8-ab89-69cc2bd6c2a6.png"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title text-center">product 1</h5>
+                </div>
+            </div>
+
+            <!-- card1 -->
+            <div class="card p-2 border-0 shadow mx-2" style="width: 18rem;">
+                <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/84af17fc-39fd-44f8-ab89-69cc2bd6c2a6.png"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title text-center">product 1</h5>
+                </div>
+            </div>
+
+            <!-- card1 -->
+            <div class="card p-2 border-0 shadow mx-2" style="width: 18rem;">
+                <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/84af17fc-39fd-44f8-ab89-69cc2bd6c2a6.png"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title text-center">product 1</h5>
+                </div>
+            </div>
+
+            <!-- card1 -->
+            <div class="card p-2 border-0 shadow mx-2" style="width: 18rem;">
+                <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/84af17fc-39fd-44f8-ab89-69cc2bd6c2a6.png"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title text-center">product 1</h5>
+                </div>
+            </div>
+
+            <!-- card1 -->
+            <div class="card p-2 border-0 shadow mx-2" style="width: 18rem;">
+                <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/84af17fc-39fd-44f8-ab89-69cc2bd6c2a6.png"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title text-center">product 1</h5>
+                </div>
+            </div>
+
+            <!-- card1 -->
+            <div class="card p-2 border-0 shadow mx-2" style="width: 18rem;">
+                <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/84af17fc-39fd-44f8-ab89-69cc2bd6c2a6.png"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title text-center">product 1</h5>
+                </div>
+            </div>
+
+            <!-- card1 -->
+            <div class="card p-2 border-0 shadow mx-2" style="width: 18rem;">
+                <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/84af17fc-39fd-44f8-ab89-69cc2bd6c2a6.png"
+                    class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title text-center">product 1</h5>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="row product-discount">
+            <h1>Today's <span class="text-success fw-bold">Discount</span></h1>
+                <div class="col-sm-10 mx-auto">
+                    <div class="row">
+                        <!-- product 1 -->
+                        <div class="card border-0 mx-auto shadow position-relative" style="width: 18rem;">
+                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6be81417-5e81-465e-9072-bd3a5dad39fc.png" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h6 class="card-title">Product 1</h6>
+                                <h6 class="card-title">Price <span>50/-kg</span></h6>
+                                
+                                <a href="#" class="btn btn-success float-end ">Add</a>
+                            </div>
+                            <span class="badge bg-danger position-absolute top-0 start-50 translate-middle">30%</span>
+                        </div>
+
+                        <div class="card border-0 mx-auto shadow position-relative" style="width: 18rem;">
+                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6be81417-5e81-465e-9072-bd3a5dad39fc.png" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h6 class="card-title">Product 1</h6>
+                                <h6 class="card-title">Price <span>50/-kg</span></h6>
+                                
+                                <a href="#" class="btn btn-success float-end ">Add</a>
+                            </div>
+                            <span class="badge bg-danger position-absolute top-0 start-50 translate-middle">30%</span>
+                        </div>
+
+
+                        <div class="card border-0 mx-auto shadow position-relative" style="width: 18rem;">
+                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6be81417-5e81-465e-9072-bd3a5dad39fc.png" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h6 class="card-title">Product 1</h6>
+                                <h6 class="card-title">Price <span>50/-kg</span></h6>
+                                
+                                <a href="#" class="btn btn-success float-end ">Add</a>
+                            </div>
+                            <span class="badge bg-danger position-absolute top-0 start-50 translate-middle">30%</span>
+                        </div>
+
+
+                        <div class="card border-0 mx-auto shadow position-relative" style="width: 18rem;">
+                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6be81417-5e81-465e-9072-bd3a5dad39fc.png" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h6 class="card-title">Product 1</h6>
+                                <h6 class="card-title">Price <span>50/-kg</span></h6>
+                                
+                                <a href="#" class="btn btn-success float-end ">Add</a>
+                            </div>
+                            <span class="badge bg-danger position-absolute top-0 start-50 translate-middle">30%</span>
+                        </div>
+
+
+                        <div class="card border-0 mx-auto shadow position-relative" style="width: 18rem;">
+                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6be81417-5e81-465e-9072-bd3a5dad39fc.png" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h6 class="card-title">Product 1</h6>
+                                <h6 class="card-title">Price <span>50/-kg</span></h6>
+                                
+                                <a href="#" class="btn btn-success float-end ">Add</a>
+                            </div>
+                            <span class="badge bg-danger position-absolute top-0 start-50 translate-middle">30%</span>
+                        </div>
+
+
+                        <div class="card border-0 mx-auto shadow position-relative" style="width: 18rem;">
+                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6be81417-5e81-465e-9072-bd3a5dad39fc.png" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h6 class="card-title">Product 1</h6>
+                                <h6 class="card-title">Price <span>50/-kg</span></h6>
+                                
+                                <a href="#" class="btn btn-success float-end ">Add</a>
+                            </div>
+                            <span class="badge bg-danger position-absolute top-0 start-50 translate-middle">30%</span>
+                        </div>
+
+
+                        <div class="card border-0 mx-auto shadow position-relative" style="width: 18rem;">
+                            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6be81417-5e81-465e-9072-bd3a5dad39fc.png" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h6 class="card-title">Product 1</h6>
+                                <h6 class="card-title">Price <span>50/-kg</span></h6>
+                                
+                                <a href="#" class="btn btn-success float-end ">Add</a>
+                            </div>
+                            <span class="badge bg-danger position-absolute top-0 start-50 translate-middle">30%</span>
+                        </div>
+
+
+
+                    </div>
+                </div>
+        </div>
+
+
+
+
+
+    </div>
+
+    <script src="../js/bootstrap.js"></script>
+</body>
+
+</html>

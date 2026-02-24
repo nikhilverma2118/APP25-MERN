@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/bootstrap.css">
+    <link rel="stylesheet" href="../../css/all.css">
+    <title>Document</title>
+    <style>
+        .box {
+            transform: translateY(-10px);
+            border-radius: 10px 10px 0 0;
+            background: linear-gradient(45deg, #f70897, rgb(149, 0, 255));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .social span {
+            padding: 5px 10px;
+            box-sizing: border-box;
+            box-shadow: 2px 2px 10px gray, -2px -2px 10px gray;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row  p-1" style="min-height: 300px;">
+            <div class="col-4 p-2 ">
+                <!-- card1 -->
+                <div class="card p-1 text-center  mx-auto" style="width: 18rem;">
+                    <div class=" box text-center shadow-lg" style="height: 150px;">
+                        <p>Anna Smith</p>
+                        <p>Graphic Developer</p>
+                        <div class="d-flex" style="gap: 10px;">
+                            <span class="ms-4">
+                                <i class="fa-brands fa-facebook"></i>
+                            </span>
+                            <span class="ms-4">
+                                <i class="fa-brands fa-square-instagram"></i>
+                            </span>
+                            <span class="ms-4">
+                                <i class="fa-brands fa-twitter"></i>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">Some quick example text to build on the card title and make up
+                            the bulk of
+                            the card’s content.
+                            Some quick example text to build on the card title and make up
+                            the bulk of
+                            the card’s content.Some quick example text to build on the card title and make up
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4 ">
+                <div class="card p-1 mx-auto" style="width: 18rem;">
+                    <img src="../../image/slider4.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h4 class="card-title text-center">Full Stack Devlopment</h4>
+                        <h6 class="text-center">Web Developer</h6>
+                        <p class="card-text text-center text-success">Some quick example text to build on
+                            the bulk of
+                            the card’s content.
+                        </p>
+                        <div class="d-flex social mt-1 text-light" style="gap: 10px;">
+                            <span class="ms-4 bg-primary">
+                                <i class="fa-brands fa-facebook"></i>
+                            </span>
+                            <span class="ms-4 bg-danger">
+                                <i class="fa-brands fa-square-instagram"></i>
+                            </span>
+                            <span class="ms-4 bg-info">
+                                <i class="fa-brands fa-twitter"></i>
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card" style="width: 18rem;">
+                <img src="../../image/slider1.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Card title</h5>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                        card’s content.</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+
+
+        </div>
+
+    </div>
+</body>
+
+</html>

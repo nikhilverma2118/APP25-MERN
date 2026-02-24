@@ -1,0 +1,52 @@
+<html>
+
+<head lang="en">
+    <title>Bootstrap Example</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="../../css/bootstrap.css" rel="stylesheet">
+    <link href="../../css/all.css" rel="stylesheet">
+    <style>
+
+    </style>
+</head>
+
+<body>
+
+
+    <!-- Button trigger modal -->
+
+    <br /><button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#exampleModal">
+        web Form
+    </button>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Login Form</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <form action="">
+                    <div class="modal-body">
+                        <b>Email</b><input type="text" class="form-control" required placeholder="" />
+                        <b>Password</b><input type="text" class="form-control" required placeholder="" />
+                        <button type="submit" class="btn btn-danger my-2">Submit</button>
+                    </div>
+                </form>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-warning" data-bs-dismiss="modal">Close</button>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <script src="../../js/bootstrap.js"></script>
+</body>
+
+</html>

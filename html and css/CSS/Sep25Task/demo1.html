@@ -1,0 +1,106 @@
+<!--
+    
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .outer{
+            height: 100px;
+            width: 700px;
+            margin: 200px auto;
+            font-size: 65px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            position: relative;
+
+        }
+        .bgtext span{
+           background: linear-gradient(rgba(234,131,234,0.5),rgba(165,234,134,0.4));
+           background-clip:text ;
+          -webkit-text-fill-color: transparent;
+          
+        }
+        p{
+            position: absolute;
+        }
+        span{
+            display: inline-block;
+        }
+
+        .ftext{
+            color:orange;
+        }
+
+        @keyframes abc{
+            0%{
+                transform:perspective(60px) rotateY(-90deg) ;
+            }
+            50%{
+                transform:perspective(60px) rotateY(0deg) ;
+            }
+            100%{
+                transform:perspective(60px) rotateY(-90deg) ;
+            }
+        }
+        .ftext span{
+            animation-name:abc ;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+        .ftext  span:nth-child(1){
+            animation-duration: 2s;
+        }
+        .ftext  span:nth-child(2){
+            animation-duration: 4s;
+        }
+        .ftext  span:nth-child(3){
+            animation-duration: 8s;
+        }
+        .ftext  span:nth-child(4){
+            animation-duration: 10s;
+        }
+        .ftext  span:nth-child(5){
+            animation-duration: 12s;
+        }
+        .ftext  span:nth-child(6){
+            animation-duration: 14s;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <div class="outer">
+
+        <p class="bgtext">
+            <span>C</span>
+            <span>O</span>
+            <span>D</span>
+            <span>E</span>
+            <span>H</span>
+            <span>E</span>
+            <span>L</span>
+            <span>P</span>
+            <span>E</span>
+            <span>R</span>
+        </p>
+         <p class="ftext">
+            <span>C</span>
+            <span>O</span>
+            <span>D</span>
+            <span>E</span>
+            <span>H</span>
+            <span>E</span>
+            <span>L</span>
+            <span>P</span>
+            <span>E</span>
+            <span>R</span>
+        </p>
+        <p></p>
+    </div>
+</body>
+</html>

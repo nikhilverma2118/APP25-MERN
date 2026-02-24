@@ -1,0 +1,172 @@
+#container{
+    width: 600px;
+    height: 600px;
+    background-color: red;
+}
+#a{
+    width: 100px;
+    height: 600px;
+    background-color: green;
+    float: left;
+}
+#b{
+    width: 400px;
+    height: 600px;
+    background-color: yellow;
+    float: left;
+}
+#c{
+    width: 100px;
+    height: 600px;
+    background-color: rgb(86, 12, 206);
+    float: left;
+}
+#a1{
+    width: 100px;
+    height: 200px;
+    background-color: blue;
+}
+#a2{
+    width: 100px;
+    height: 200px;
+    background-color: rgb(114, 4, 64);
+}
+#a3{
+    width: 100px;
+    height: 200px;
+    background-color: rgb(137, 194, 6);
+}
+#c1{
+    width: 100px;
+    height: 200px;
+    background-color: rgb(131, 7, 83);
+}
+#c2{
+    width: 100px;
+    height: 200px;
+    background-color: rgb(21, 41, 156);
+}
+#c3{
+    width: 100px;
+    height: 200px;
+    background-color: rgb(101, 29, 168);
+}
+#b1{
+    width: 400px;
+    height: 100px;
+    background-color: red;
+}
+#b2{
+    width: 400px;
+    height: 200px;
+    background-color: rgb(146, 39, 39);
+}
+#b3{
+    width: 400px;
+    height: 200px;
+    background-color: rgb(83, 2, 2);
+}
+#b4{
+    width: 400px;
+    height: 100px;
+    background-color: rgb(6, 49, 128);
+}
+#b21{
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    float: left;
+}
+#b22{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(158, 158, 17);
+    float: left;
+}
+#b211{
+    width: 200px;
+    height: 80px;
+    background-color: grey;
+}
+#b2111{
+    width:100px;
+    height: 80px;
+    background-color: rebeccapurple;
+    float: left;
+}
+#b2112{
+    width:100px;
+    height:80px;
+    background-color: rgb(121, 39, 202);
+    float: left;
+}
+#b221{
+    width: 40px;
+    height: 200px;
+    background-color: rgb(20, 206, 91);
+    float: left;
+}
+#b222{
+    width: 120px;
+    height: 200px;
+    background-color: rgb(42, 9, 228);
+    float: left;
+}
+#b223{
+    width: 40px;
+    height: 200px;
+    background-color: rgb(196, 9, 81);
+    float: left;
+}
+#b31{
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    float: left;
+}
+#b32{
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    float: left;
+}
+#b311{
+    width: 40px;
+    height: 200px;
+    float: left;
+    background-color: green;
+}
+#b312{
+    width: 120px;
+    height: 200px;
+    float: left;
+    background-color: rgba(174, 12, 189, 0.753);
+}
+#b313{
+    width: 40px;
+    height: 200px;
+    float: left;
+    background-color: rgba(113, 11, 209, 0.753);
+}
+#b321{
+    width:200px;
+    height: 50px;
+    background-color: white;
+}
+#b322{
+    width:200px;
+    height: 150px;
+    background-color: rgb(21, 70, 175);
+}
+#b3221{
+    width: 100px;
+    height:150px;
+    float: left;
+    background-color: rgb(216, 15, 15);
+}
+#b3222{
+    width: 100px;
+    height:150px;
+    float: left;
+    background-color: rgb(187, 8, 148);
+}

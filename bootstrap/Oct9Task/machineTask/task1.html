@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/bootstrap.css">
+    <link rel="stylesheet" href="../../css/all.css">
+    <title>Document</title>
+    <style>
+        body {
+            overflow-x: hidden;
+        }
+
+        .bg-color1 {
+            background: #832729;
+        }
+
+        .text-color {
+            color: #832729;
+        }
+
+        .navbar {
+            height: 50px;
+        }
+
+        .font-size {
+            font-size: 13px;
+        }
+
+        .font-size2 {
+            font-size: 14px;
+        }
+
+        .navbar-nav:hover .nav-link:hover {
+            color: #832729;
+        }
+
+        .text-translate {
+            transform: translateY(-80px);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid p-0">
+        <!-- navbar -->
+        <div class="row navbar">
+            <div class="col-sm-3 ps-5">
+                <img style="height:50px"
+                    src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48c3ZnIGlkPSJhIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTQuODMgNzQuNzkiPjxkZWZzPjxzdHlsZT4uYntmaWxsOiM4MzI3Mjk7ZmlsbC1ydWxlOmV2ZW5vZGQ7fTwvc3R5bGU+PC9kZWZzPjxwYXRoIGNsYXNzPSJiIiBkPSJNMzguNzksNy41NWMtLjYyLTIuOTEsMS4zMi01LjU2LDQuMTUtNS41Nmg3Ljk1YzIuMTIsLjA5LDQuNzctMS41OSw0Ljc3LTEuNTlWMTMuNzNjMCwxMy41MS03LjQyLDE5LjI0LTEwLjg2LDE5Ljc3LS42MiwuMjctMS4wNiwuMDktLjI2LS41Myw0LjY4LTMsNy40Mi0xMC4xNSw3LjY4LTE2LjI0VjQuNTVjLS45NywuNjItMi44MiwuNzEtMi44MiwuNzFoLTYuOTdjLTEuODUsMC0yLjgyLC42Mi0zLjYyLDIuMjltMzUuNTgsMGMuNjItMi45MS0xLjI0LTUuNTYtNC4xNS01LjU2aC03Ljk1Yy0yLjAzLC4wOS00Ljc3LTEuNTktNC43Ny0xLjU5VjEzLjczYzAsMTMuNTEsNy40MiwxOS4yNCwxMC44NiwxOS43NywuNjIsLjI3LDEuMDYsLjA5LC4yNy0uNTMtNC42OC0zLTcuNDItMTAuMTUtNy42OC0xNi4yNFY0LjU1Yy45NywuNjIsMi44MiwuNzEsMi44MiwuNzFoNy4wNmMxLjg1LDAsMi44MywuNjIsMy41MywyLjI5aDBaTTIwLjI2LDYyLjk5Yy0uNzEtMS43Ny0uMTgtMy43MSwuMjYtNC40MWg4LjAzdjQuNDFoMi4wM3YtMTkuNTFzLS42Mi0uMDktMS4wNiwuNjJjLTMsNC43Ny01LjMsNi04LjY1LDkuMzYtMi44MywyLjgyLTQuOTQsNi0zLjg5LDkuNTNoMy4yN1ptLjg4LTUuNzRoNy40MnYtOC4zOWMtMS44NSwzLjQ0LTYuMjcsNS4zLTcuNDIsOC4zOVptODQuOTMtMTUuOGMtMi41NiwyLjAzLTQuNjgsMy44LTUuODMsNi40NC0xLjI0LDIuNjUtMS41OSw2LjQ0LDAsOS43MSwxLjc3LDMuNjIsMy44LDUuNTYsNi4xOCw3Ljk0LDEuNjgsMS44NSw0Ljg2LDUuNTYsMy44LDguODMsLjc5LDAsMS44NS0xLjk0LDIuMDMtMi42NSwuNDQtMi4yOSwuMTgtMy40NC0uNzktNS4xMi0uNjItMS4xNS0xLjk0LTIuMjktMi45MS0zLjQ0LDEuNDEtMS4xNSwyLjkxLTIuODMsNC4xNS00LjUsMS41OS0yLjIxLDIuNTYtNS45MSwuNTMtOS41My0xLjg1LTMuNDQtNy4wNi02LjYyLTcuMTUtNy42OGgwWm0xLjA2LDIwLjM5Yy0yLjAzLTEuNjgtMy4yNy0zLjA5LTQuNS01LjgzLTEuMjQtMi40Ny0xLjMyLTUuMzktLjc5LTcuNDIsLjYyLTIuMjEsMi4xMi0zLjgsMy41My00Ljk0LDEuNTksMS4xNSwzLjI3LDIuNTYsNC41LDQuNTksMi4wMywzLjQ0LDIuMDMsNS45MSwuNzEsOS4yNy0uNzksMS45NC0xLjY4LDMuMDktMy40NCw0LjMzaDBaTS41Nyw0NS4wN2MtLjM1LS43MSwuMTgtMi41NiwyLjMtMi4zOEgxMy4yOGMxLjMyLC4wOSwyLjEyLS44OCwzLjgtLjcxLTIuMzgsMS45NC0yLjY1LDIuOTEtMy4wOSw0Ljc3bC0xLjY4LDEzLjY4Yy0uNDQsNS41NiwxLjE1LDEwLjE1LDUuMywxMy45NS0yLjU2LC4zNS04LjEyLTMuNzEtOC4zLTExLjEyLS4xOC0zLjcxLC44OC0xNS41NCwuODgtMTUuNTQsLjI2LTEuOTQsMS41LTMuMzUsMS41LTMuMzVIMS44Yy0uNjIsLjA5LS45NywuMDktMS4yNCwuNzFILjU3Wm04MS44NCwxNy4zOWgyLjU2di01LjIxaDYuOTd2NS40N2gyLjY1di0xOC44OWgtMi42NXYxMS45MmgtNi45N3YtMTEuOTJoLTIuNTZ2MTguNjNoMFptLTcuMTUtMTQuMjFjLS42MiwuMTgtMS4yNC0uMDktMS44NS0uNjItLjg4LS43OS0xLjI0LTEuNTktMi4zOC0yLjI5LTEuMjQtLjYyLTMtLjcxLTQuMDYsLjA5LS45NywuNzEtLjk3LDIuMywuMDksMy4xOCwyLjAzLDEuNTksNC4yNCwyLjQ3LDYuOCwzLjgsNC42OCwyLjQ3LDUuNDcsNi44LDIuMjEsOS0yLjc0LDEuODUtNi4xOCwyLjAzLTkuMjcsLjg4LTIuMzgtLjk3LTQuMjQtMi45MS00LjUtNS4zLDEuNTksMCwyLjEyLC43MSwyLjc0LDEuNjgsLjk3LDEuMzIsMS41OSwxLjg1LDMsMi40NywyLjAzLC43OSw0LjMzLC41Myw1LjY1LS4yNiwxLjk0LTEuMjQsMS42OC0zLjI3LC4yNi00LjU5LTIuOTEtMi43NC02LjUzLTMuNTMtOC41Ni01LjU2LTEuNzctMS43Ny0yLjM4LTMuNzEtLjUzLTUuNzQsMS41OS0xLjY4LDUuODMtMi4yMSw4LjMtLjA5LDEuMDYsLjk3LDEuODUsMi4xMiwyLjEyLDMuMzVoMFptLTIxLjEtMTAuMDZjMC0xLjQxLDEuMDYtMi40NywyLjQ3LTIuNDcsMS4yNCwwLDIuMzgsMS4wNiwyLjM4LDIuNDcsMCwxLjMyLTEuMTUsMi40Ny0yLjM4LDIuNDctMS40MSwwLTIuNDctMS4xNS0yLjQ3LTIuNDdabTEuMTUsNS42NWgyLjQ3djE5LjE2aC0yLjQ3di0xOS4xNlptLTE5LjI1LDE5LjE2aDEuNzd2LTEzLjE1Yy44OCwyLjU2LDUuMjEsNS45Miw1LjIxLDUuOTIsMCwwLDMuMzUsMi44Myw0Ljk0LDYuNzFsMS4wNiwuNTN2LTE5LjE2aC0xLjc3djEzLjQyYy0uOTctMi41Ni00Ljc3LTUuNTYtNC43Ny01LjU2LTIuOTEtMi41Ni00Ljg2LTYuMDktNS4zLTcuNzdsLTEuMTUtLjM1djE5LjQyaDBaIi8+PC9zdmc+"
+                    alt="">
+            </div>
+            <div class="col-sm-6 ">
+                <div class="input-group border px-2 py-1 rounded-pill">
+                    <span class="input-group-text border-0 text-color bg-white"> <i
+                            class="fa-solid fa-search"></i></span>
+                    <input type="search" class="form-control border-0" placeholder="Search For Gold Jewellery">
+                    <span class="input-group-text border-0 text-color font-size2 bg-white"><i
+                            class="fa-solid fa-camera"></i></span>
+                    <span class="input-group-text border-0 text-color font-size2 bg-white"><i
+                            class="fa-solid fa-microphone"></i></span>
+                </div>
+            </div>
+            <div class="col-sm-3 pe-5">
+                <div class="float-end">
+                    <span class="mx-2 font-size2"><img
+                            src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw4f3843a4/diamond-icon.svg"
+                            alt=""></span>
+                    <span class="mx-2  font-size2"><i class="fa-solid fa-store text-color"></i></span>
+                    <span class="mx-2 font-size2"><i class="fa-solid fa-heart text-color"></i></span>
+                    <span class="mx-2 font-size2"><i class="fa-solid fa-user text-color"></i></span>
+                    <span class="mx-2 font-size2"><i class="fa-solid fa-cart-shopping text-color"></i></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- menubar -->
+        <div class="row menubar my-4 ">
+
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse font-size" id="navbarNav">
+                        <ul class="navbar-nav gap-5 mx-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#"><img style="width: 20px;"
+                                        src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw2ee8f0b6/header-mega-menu/thumbnail-icons/all-jewellery-l1.svg"
+                                        alt=""> All Jewellery</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">
+                                    <img src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw981316d3/header-mega-menu/thumbnail-icons/gold-l1.svg"
+                                        alt="" style="width: 20px;">
+                                    Gold</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">
+                                    <img src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dwc45fe833/header-mega-menu/thumbnail-icons/diamond-l1.svg"
+                                        style="height: 20px;" alt="">
+                                    Dimond</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " aria-disabled="true">
+                                    <img src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw948435f7/header-mega-menu/thumbnail-icons/earrings-l1.svg"
+                                        style="height: 20px;" alt="">
+                                    Earring</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " aria-disabled="true">
+                                    <img src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw0bb9456d/header-mega-menu/thumbnail-icons/rings-l1.svg"
+                                        style="height: 20px;" alt="">
+                                    Rings</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " aria-disabled="true">
+                                    <img src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw7a595219/header-mega-menu/thumbnail-icons/dailywear-l1.svg"
+                                        style="height: 20px;" alt="">
+                                    Daily Wear</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " aria-disabled="true">
+                                    <img src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw869e84c0/header-mega-menu/thumbnail-icons/collection-l1.svg"
+                                        style="height: 20px;" alt="">
+                                    Collections</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " aria-disabled="true">
+                                    <img src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw63798178/header-mega-menu/thumbnail-icons/gifting-l1.svg"
+                                        style="height: 20px;" alt="">
+                                    Gifting</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " aria-disabled="true">
+                                    <img src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dwaf05c947/header-mega-menu/thumbnail-icons/more-l1.svg"
+                                        alt="" style="height: 20px;">
+                                    More</a>
+
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+        </div>
+
+        <!-- slider -->
+        <div class="row mx-2 slider">
+            <div class="col-sm-11 mx-auto">
+
+                <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+                            aria-label="Slide 4"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"
+                            aria-label="Slide 5"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5"
+                            aria-label="Slide 6"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="6"
+                            aria-label="Slide 7"></button>
+                    </div>
+                    <div class="carousel-inner rounded-4">
+                        <div class="carousel-item active">
+                            <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw1fc39ae3/homepage/HeroBanner/mriganka-desktop.jpg"
+                                class="d-block w-100 rounde-2" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw32e1f8d0/homepage/HeroBanner/floral-bloom-desktop.jpg"
+                                class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwd480ee83/homepage/HeroBanner/sachin-exchange-desktop.jpg"
+                                class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwd480ee83/homepage/HeroBanner/sachin-exchange-desktop.jpg"
+                                class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwa85a00d2/homepage/HeroBanner/festive-edit-desktop.jpg"
+                                class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw2be157a8/homepage/HeroBanner/drops-of-radiance-desktop.jpg"
+                                class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwb3ca7843/homepage/HeroBanner/dailywear-desktop1.jpg"
+                                class="d-block w-100" alt="...">
+                        </div>
+
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+
+
+            </div>
+        </div>
+
+        <!-- collection section -->
+        <div class="row collections px-3 my-3">
+            <div class="col-sm-12 p-2">
+                <div class="row ">
+                    <div class="text-center fs-2 fw-bold text-color mt-2">Tanishq Collections</div>
+                    <div class="text-center  mb-3">Explore our newly launched collection</div>
+                </div>
+                <div class="row p-4 ">
+                    <div class="col-sm-6 p-1 ">
+                        <img class="w-100 img-fluid rounded-4 mt-1"
+                            src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwc5b6b963/homepage/tanishq-collections/festive-edit-desktop.jpg"
+                            alt="">
+                    </div>
+                    <div class="col-sm-6 ">
+
+
+                        <div class="row my-0 p-2" style="height: 360px;">
+                            <img class="rounded-4 img-fluid"
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwfba22b76/homepage/tanishq-collections/stunning-every-ear.jpg"
+                                alt="">
+                        </div>
+                        <div class="row p-0 p-2" style="height: 360px;">
+                            <img class="rounded-4 img-fluid"
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw43869af4/homepage/tanishq-collections/floral-bloom.jpg"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- maching -->
+        <div class="row collections px-5 my-3">
+            <div class="col-sm-12 p-2">
+
+                <div class="row">
+                    <div class="text-center fs-2 fw-bold mt-2">Find Your Perfect Match</div>
+                    <div class="text-center  mb-3">Shop by Categories</div>
+                </div>
+
+                <div class="row">
+                    <div class="col-12">
+                        <div class="row p-1">
+                            <!-- card section -->
+                            <div class="col-12 col-sm-3">
+                                <!-- card 1 -->
+                                <div class="card mx-auto mx-2 p-3 border-0" style="width: 18rem;">
+                                    <img class="rounded-4"
+                                        src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw83758477/homepage/shopByCategory/earrings-cat.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-center">Earrings</h5>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-3">
+                                <!-- card 1 -->
+                                <div class="card mx-auto mx-2 p-3 border-0" style="width: 18rem;">
+                                    <img class="rounded-4"
+                                        src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw47da8133/homepage/shopByCategory/rings-cat.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-center">Finger Rings</h5>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-3">
+                                <!-- card 1 -->
+                                <div class="card mx-auto mx-2 p-3 border-0" style="width: 18rem;">
+                                    <img class="rounded-4"
+                                        src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw63553376/homepage/shopByCategory/pendants-cat.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-center">Pendants</h5>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-3">
+                                <!-- card 1 -->
+                                <div class="card mx-auto mx-2 p-3 border-0" style="width: 18rem;">
+                                    <img class="rounded-4"
+                                        src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw442a2739/homepage/shopByCategory/mangalsutra-cat.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-center">Mangalsutra</h5>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row p-1">
+                            <!-- card section -->
+                            <div class="col-12 col-sm-3">
+                                <!-- card 1 -->
+                                <div class="card mx-auto mx-2 p-3 border-0" style="width: 18rem;">
+                                    <img class="rounded-4"
+                                        src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw2562a9fe/homepage/shopByCategory/bracelets-cat.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-center">Bracelets</h5>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-3">
+                                <!-- card 1 -->
+                                <div class="card mx-auto mx-2 p-3 border-0" style="width: 18rem;">
+                                    <img class="rounded-4"
+                                        src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw1226b98b/homepage/shopByCategory/bangles-cat.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-center">Bangles</h5>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-3">
+                                <!-- card 1 -->
+                                <div class="card mx-auto mx-2 p-3 border-0" style="width: 18rem;">
+                                    <img class="rounded-4"
+                                        src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwd0550e4c/homepage/shopByCategory/chains-cat.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-center">Chains</h5>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-3">
+                                <!-- card 1 -->
+                                <div class="card mx-auto mx-2 p-3 border-0" style="width: 18rem;">
+                                    <img class="rounded-4"
+                                        src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw811a2edc/homepage/shopByCategory/all-jew-cat.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-center">View All</h5>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- tranding now section -->
+        <div class="row collections px-5 my-3">
+            <div class="col-sm-12 p-2">
+
+                <div class="row">
+                    <div class="text-center fs-2 fw-bold mt-2">Trending Now</div>
+                    <div class="text-center  mb-3">Jewellery pieces everyone’s eyeing right now</div>
+                </div>
+
+                <div class="row">
+                    <div class="col-12">
+                        <div class="row p-1">
+                            <!-- card section -->
+                            <div class="col-12 col-sm-4">
+                                <!-- card 1 -->
+                                <div class="card mx-auto mx-2 p-3 border-0" style="width: 22rem;">
+                                    <img class="rounded-4"
+                                        src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw04fafb24/homepage/trendingNow/auspicious-trending.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-center">Earrings</h5>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-4">
+                                <!-- card 1 -->
+                                <div class="card mx-auto mx-2 p-3 border-0" style="width: 22rem;">
+                                    <img class="rounded-4"
+                                        src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwd7004c0d/homepage/trendingNow/gifting.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-center">Gifting Jewellery</h5>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-4">
+                                <!-- card 1 -->
+                                <div class="card mx-auto mx-2 p-3 border-0" style="width: 22rem;">
+                                    <img class="rounded-4"
+                                        src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw14cb72b2/homepage/trendingNow/drops-of-radiance.jpg"
+                                        class="card-img-top" alt="...">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-center">Drops of Radiance</h5>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- collection section -->
+        <div class="row collections px-3 my-3">
+            <div class="col-sm-12 p-2">
+                <div class="row ">
+                    <div class="text-center fs-2 fw-bold text-color mt-2">Tanishq World</div>
+                    <div class="text-center  mb-3">A companion for every occasion</div>
+                </div>
+                <div class="row p-4 ">
+                    <div class="col-sm-6 p-1 ">
+
+                        <div class="row my-0 p-2" style="height: 360px;">
+                            <img style="width: 100%; height: 100%;" class="rounded-4 img-fluid"
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw770a9bca/homepage/tanishq-pillars/tw-nt-wedding-desktop.jpg"
+                                alt="">
+                        </div>
+                        <div class="row p-0 p-2" style="height: 360px;">
+                            <img style="width: 100%; height: 100%;" class="rounded-4 img-fluid"
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw60988e8b/homepage/tanishq-pillars/tw-nt-gold-desktop.jpg"
+                                alt="">
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 ">
+
+                        <div class="row my-0 p-2" style="height: 400px;">
+                            <img class="rounded-4 img-fluid" style="height: 99%;"
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw1f6a4391/homepage/tanishq-pillars/fod-diamond-desktop.jpg"
+                                alt="">
+                        </div>
+                        <div class="row p-0 p-2" style="height: 320px;">
+                            <img style="width: 100%; height: 100%;" class="rounded-4 img-fluid"
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw0f91b4a3/homepage/tanishq-pillars/ai-dailywear-desktop.jpg"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- arrivals section -->
+        <div class="row mt-2 arrivals position-relative">
+            <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw08083f53/homepage/new-arrivals/new-arrivals-background.jpg"
+                alt="">
+            <div class="col-12 col-sm-6 mt-1 mt-sm-5 text-light p-4 mx-4 position-absolute z-1">
+                <h3>New Arrivals</h3>
+                <div class=" font-size"> New Arrivals Dropping Daily, Monday through Friday. Explore the Latest Launches
+                    Now!</div>
+            </div>
+        </div>
+
+        <div class="row p-3 text-translate">
+            <div class="col-sm-5 mx-auto rounded-3 p-2 m-1 bg-light ">
+                <img class="img-fluid" rounded-3
+                    src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw18b13530/homepage/new-arrivals/auspicious-pendants.jpg"
+                    alt="">
+            </div>
+            <div class="col-sm-5 p-2 rounded-3 m-1 mx-auto bg-light">
+                <img class="img-fluid rounded-3"
+                    src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw61e00f9d/homepage/new-arrivals/karwachauth.jpg"
+                    alt="">
+            </div>
+        </div>
+
+
+    </div>
+
+
+
+
+    <script src="../../js/bootstrap.js"></script>
+</body>
+
+</html>

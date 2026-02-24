@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        :root {
+            --textcolor: #f75707;
+            --text-size: 20px;
+        }
+
+        .text-color {
+            color: #f75707;
+        }
+
+        .outer {
+            width: 1200px;
+            min-height: 600px;
+            background-color: #dbe9f7;
+            margin: 0px auto;
+        }
+
+        .topnav {
+            width: 1200px;
+            height: 60px;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+
+        .d-flex {
+            display: flex;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        .small-size {
+            font-size: 12px;
+        }
+
+        nav {
+            width: 1200px;
+            height: 50px;
+            background-color: #f75707;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        nav ul {
+            list-style-type: none;
+        }
+
+        nav ul li {
+            width: 80px;
+            height: 40px;
+            text-align: center;
+            line-height: 40px;
+            float: left;
+            margin-left: 20px;
+            transform: translateY(-9px);
+        }
+
+        nav ul a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .slider {
+            width: 1200px;
+            height: 500px;
+            background: linear-gradient(rgba(0, 0, 0, 0.4)), url(../image/slider1.jpg);
+            position: relative;
+        }
+
+        .innersliderbox {
+            width: 400px;
+            height: 400px;
+            position: absolute;
+            top: 50px;
+            left: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: white;
+        }
+        .heading{
+            font-size: 25px;
+        }
+        .btn-box{
+            margin-top: 20px;
+        }
+        .btn{
+            padding: 5px 15px;
+            box-sizing: border-box;
+            border: 1px solid white;
+            color: white;
+            background-color: transparent;
+        }
+        .goodreasion{
+            width: 1200px;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 0px 150px;
+            box-sizing: border-box;
+            
+        }
+        .card-section{
+            width: 1200px;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+           
+        }
+        .card-section2{
+            width: 1000px;
+            height: 320px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card{
+            width: 250px;
+            height: 280px;
+            margin-left: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding:10px 60px;
+            box-sizing: border-box;
+        }
+        .card button{
+            border: none;
+            color: white;
+            background-color: var(--textcolor);
+            padding: 3px 8px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="outer">
+
+        <div class="topnav">
+            <p class="text-color">&copy; <span>cdorhskdfje</span>dwedew099</p>
+            <div class="d-flex">
+                <div class="d-flex">
+                    <div>
+                        <b>Mobile Number</b><br>
+                        <span class="small-size"><a href="#" style="text-decoration: none; color: black;">+91-7564548394</a></span>
+                    </div>
+                </div>
+                <div class="d-flex">
+                    <div>
+                        <b> Email id</b><br>
+                        <span class="small-size"> <a href="#" style="text-decoration: none; color: black;">nikhi@gmail.com</a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav>
+            <div>
+                <ul>
+                    <a href="#">
+                        <li>Home</li>
+                    </a>
+                    <a href="#">
+                        <li>About Us</li>
+                    </a>
+                    <a href="#">
+                        <li>Services</li>
+                    </a>
+                    <a href="#">
+                        <li>Gallery</li>
+                    </a>
+                    <a href="#">
+                        <li>Contact Us</li>
+                    </a>
+                </ul>
+            </div>
+            <span style="margin-left: 300px;color: white;"><a href="#" style="text-decoration: none; color: white;">All Social Media Link</a></span>
+            <div>
+
+            </div>
+        </nav>
+
+        <div class="slider">
+            <div class="innersliderbox">
+                <div class="heading">We Help Entrepreneurs <br> Achieve Their Goals</div>
+                <div class="d-flex">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magni,dolorem. Lorem ipsum dolor sit amet.</div>
+                <div class="btn-box">
+                    <button class="btn" style="background-color: var(--textcolor); border: none;">Register now</button>
+                    <button class="btn">About Company</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="goodreasion">
+            <div>
+                <h2 style="margin: 7px;">
+                    Six Good Reasons to Choose
+                </h2>
+            </div>
+            <div>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel quos necessitatibus voluptate assumenda doloremque, neque aliquid magni eligendi dolor dicta ipsum dolorem! Ullam eos maiores voluptatibus ea a neque deserunt!
+                Magnam modi expedita molestiae tempore minima dicta quo veniam sapiente libero, eum, rem qui illo voluptatibus facere, sint ducimus. Minima possimus in porro quo odit cumque numquam, nobis nostrum sint.
+            </div>
+        </div>
+
+        <div class="card-section">
+            <div class="card-section2">
+                <div class="card">
+                    <img src="../image/img3.jpeg" alt="" width="100px" height="90px">
+                    <p>Community</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                    <button>Show This</button>
+                </div>
+
+                <div class="card">
+                    <img src="../image/img4.jpeg" alt="" width="100px" height="90px">
+                    <p>Community</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                    <button>Show This</button>
+                </div>
+
+                <div class="card">
+                    <img src="../image/img5.jpeg" alt="" width="100px" height="90px">
+                    <p>Community</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                    <button>Show This</button>
+                </div>
+                
+            </div>
+        </div>
+
+
+
+
+    </div>
+</body>
+
+</html>

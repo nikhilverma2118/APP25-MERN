@@ -1,0 +1,85 @@
+<html>
+
+<head>
+    <style>
+        #outer {
+            width: 400px;
+            height: 430px;
+            background: linear-gradient(to left, purple, blue);
+            margin: 100px auto;
+        }
+        
+        .a {
+            width: 50px;
+            min-height: 430px;
+            float: left;
+        }
+        
+        .b {
+            width: 300px;
+            min-height: 430px;
+            float: left;
+            background-color: white;
+            box-sizing: border-box;
+            border: 2px solid purple;
+            border-radius: 10px;
+            padding: 30px;
+        }
+        
+        .r1 {
+            font-size: 27px;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        .txt {
+            width: 100%;
+            height: 40px;
+            border-left: none;
+            border-right: none;
+            border-top: none;
+            border-bottom-color: grey;
+        }
+        
+        .btn {
+            width: 100%;
+            border: none;
+            height: 30px;
+            color: black;
+            font-weight: bold;
+            border-radius: 20px;
+            background: linear-gradient(#f0f0f0);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+        <div class="a"></div>
+        <div class="b">
+            <div class="r1">Register</div>
+            <hr/><br/>
+            <div>
+                <label>
+                <input type="text" class="txt" placeholder="Name"/>
+            </label><br/> <br/>
+                <label>
+                <input type="email" class="txt" placeholder="Email"/>
+            </label><br/> <br/><label>
+                <input type="password" class="txt" placeholder="Password"/>
+            </label><br/> <br/> <label>
+                <input type="password" class="txt" placeholder="Confirm password"/>
+            </label><br/> <br/>
+                <div> <button class="btn">Sign Up</button></div><br/>
+                <div style="text-align:center;">Have an Account?
+                    <font color="skyblue">
+                        <a href="">Login Here</a>
+                    </font>
+                </div>
+            </div>
+        </div>
+        <div class="a"></div>
+    </div>
+</body>
+
+</html>

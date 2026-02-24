@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        :root {
+            --color1: #fec800;
+            --color2: #121252;
+
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .outer {
+            width: 1200px;
+            min-height: 500px;
+            margin: 0px auto;
+        }
+
+        header {
+            width: 1200px;
+            height: 40px;
+            background-color: var(--color2);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 0px 20px;
+            box-sizing: border-box;
+            color: white;
+        }
+
+        .header-contact {
+            display: flex;
+            gap: 40px;
+            margin-left: 20px;
+        }
+
+        .head-btn {
+            padding: 8px 20px;
+            box-sizing: border-box;
+            background: var(--color1);
+            border: none;
+        }
+
+        nav {
+            width: 1200px;
+            height: 60px;
+        }
+
+        .logo {
+            width: 400px;
+            height: 60px;
+            float: left;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo select {
+            padding: 5px 10px;
+            box-sizing: border-box;
+            border: none;
+            font-size: 16px;
+            background: transparent;
+        }
+
+        .logo input {
+            padding: 10px 20px;
+            box-sizing: border-box;
+            border: 1px solid #d9d7d7;
+            font-size: 16px;
+            background: transparent;
+        }
+        .slider{
+            width: 1200px;
+            height: 500px;
+            background: linear-gradient(rgba(0,0,0,.6)),url(../image/slider1.jpg);
+            background-size: cover;
+            background-position: center;
+            position: relative ;
+        }
+        .innerSlider{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            color: white;
+            text-align: center;
+            font-size: 28px;
+        }
+        .slid-btn{
+            padding: 10px 20px;
+            background: var(--color1);
+            border: none;
+            border-radius: 5px;
+        }
+        .outercard{
+            width: 1200px;
+            min-height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card{
+            width: 300px;
+            height: 300px;
+            background: white;
+            margin: 20px;
+            transform: translateY(-90px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 0px 20px;
+            box-sizing: border-box;
+            box-shadow: 0px 0px 10px rgba(146, 145, 145, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="outer">
+
+        <header>
+            <div class="header-contact">
+                <div>
+                    <span style="color:var(--color1);"><i class="fa-solid fa-phone"></i></span>
+                    <span>84638463937</span>
+                </div>
+                <div>
+                    <span style="color:var(--color1);"><i class="fa-solid fa-envelope"></i></span>
+                    <span>84638463937</span>
+                </div>
+            </div>
+            <div class="headerbtn">
+                <button class="head-btn">Apply Now</button>
+            </div>
+        </header>
+
+        <nav>
+            <div class="logo">
+                <img src="./image/logo1.jpg" width="45%" alt="">
+            </div>
+            <div class="logo">
+                <ul
+                    style="list-style: none; display: flex; gap: 30px; align-items: center; justify-content: center; height: 60px; margin:0px; padding:0px;">
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>
+                        <select>
+                            <option>Page</option>
+                        </select>
+                    </li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+            <div class="logo">
+                <input type="search" placeholder="Search..." style="">
+            </div>
+        </nav>
+
+        <div class="slider">
+            <div class="innerSlider">
+                <h1>Better Education For A <br> Better World</h1>
+                <button class="slid-btn">Read More</button>
+            </div>
+        </div>
+
+        <div class="outercard">
+            <div class="card">
+                <div><i class="fa-solid fa-laptop" style="color: var(--color1);"></i></div>
+                <h4>Larn Courses Online</h4>
+                <p style="text-align: center;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, est.Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, est</p>
+                 <button class="slid-btn">Read More</button>
+            </div>
+            <div class="card">
+                <div><i class="fa-solid fa-users-rays" style="color: var(--color1);"></i></div>
+                <h4>Highly Qualifield Teachers</h4>
+                <p style="text-align: center;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, est.Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, est</p>
+                 <button class="slid-btn">Read More</button>
+            </div>
+            <div class="card">
+                <div><i class="fa-solid fa-book" style="color: var(--color1);"></i></div>
+                <h4>Book Library & Store</h4>
+                <p style="text-align: center;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, est.Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, est</p>
+                 <button class="slid-btn">Read More</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

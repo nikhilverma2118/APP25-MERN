@@ -1,0 +1,61 @@
+<!--
+    create a responshive form
+    group class is used:-(input-group,form-control->isko input ko responshive banane k liye use krte h)
+                        ex:-
+                            <div class="input-group mb-3">
+                                <span class="input-group-text">@</span>
+                                <input type="text" class="form-control" >
+                            </div>
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <link rel="stylesheet" href="../css/all.css">
+    <title>Document</title>
+    <style>
+        body {
+            background: url(../image/slider4.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        .login {
+            background: rgba(0, 0, 0, 0.4);
+            border-left: 5px solid orange;
+            border-right: 5px solid orange;
+            transition: all 0.5s;
+            
+        }
+
+        .login:hover {
+            transform: translateY(50px) !important;
+            transition: all 0.5s;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-10 login  col-sm-8 col-md-5 col-lg-4 mx-auto my-5 p-3 text-white rounded">
+                <h4 class="my-2 text-center">Admin <span class="text-warning">Login</span><i
+                        class="fa-solid fa-key fa-spin ms-2"></i></h4>
+                <div class="mb-3">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" placeholder="Enter a Name" class="form-control" id="name">
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" placeholder="Enter a password" class="form-control" id="password">
+                </div>
+                <div class="mb-3">
+                    <input type="submit" class="btn btn-warning w-100" value="Login">
+                </div>
+            </div>
+</body>
+
+</html>

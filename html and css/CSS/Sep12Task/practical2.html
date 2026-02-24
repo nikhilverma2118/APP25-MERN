@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .outer {
+            width: 500px;
+            height: 500px;
+            background-color: black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            margin: 40px auto;
+
+
+        }
+
+        .bb1 {
+            animation: buble 5s infinite;
+        }
+
+        .box {
+            width: 400px;
+            height: 350px;
+            background: linear-gradient(rgba(0, 0, 0, 0.5)), url(../image/img3.jpeg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            animation: abc 3s infinite;
+            font-size: 40px;
+            text-align: center;
+            color: white;
+           
+        }
+
+        @keyframes abc {
+            0% {
+                background: linear-gradient(rgba(0, 0, 0, 0.5)), url(../image/img3.jpeg);
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+
+            25% {
+                background: linear-gradient(rgba(0, 0, 0, 0.5)), url(../image/img4.jpeg);
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+
+            50% {
+                background: linear-gradient(rgba(0, 0, 0, 0.5)), url(../image/img5.jpeg);
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+
+            75% {
+                background: linear-gradient(rgba(0, 0, 0, 0.5)), url(../image/img2.jpg);
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+
+            100% {
+                background: linear-gradient(rgba(0, 0, 0, 0.5)), url(../image/img3.jpeg);
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+
+        }
+
+        .img1 {
+            width: 20px;
+            height: 20px;
+            opacity: 0.6;
+        }
+
+        .img2 {
+            width: 30px;
+            height: 30px;
+            opacity: 0.5;
+        }
+
+        .img3 {
+            width: 30px;
+            height: 30px;
+            opacity: 0.4;
+        }
+
+        .img4 {
+            width: 35px;
+            height: 35px;
+            opacity: 0.6;
+        }
+
+        .img5 {
+            width: 15px;
+            height: 15px;
+             opacity: 0.5;
+        }
+
+        .img6 {
+            width: 25px;
+            height: 25px;
+             opacity: 0.6;
+        }
+
+        .img7 {
+            width: 30px;
+            height: 30px;
+             opacity: 0.4;
+        }
+
+        .img8 {
+            width: 22px;
+            height: 22px;
+             opacity: 0.5;
+        }
+
+        .img9 {
+            width: 38px;
+            height: 38px;
+             opacity: 0.3;
+        }
+
+        .img10 {
+            width: 19px;
+            height: 19px;
+             opacity: 0.4;
+        }
+
+        .img11 {
+            width: 29px;
+            height: 29px;
+             opacity: 0.5;
+        }
+
+        .img12 {
+            width: 29px;
+            height: 29px;
+             opacity: 0.6;
+        }
+
+        .bbl1 {
+
+            position: absolute;
+            top: 0px;
+            left: 1%;
+            animation: buble 5s linear infinite alternate;
+        }
+
+        .bbl2 {
+
+            position: absolute;
+            bottom: 0px;
+            left: 8%;
+            animation: buble 4s  ease infinite alternate;
+
+        }
+
+        .bbl3 {
+
+            position: absolute;
+            top: 0px;
+            left: 15%;
+             animation: buble 3s  ease-in-out infinite alternate;
+        }
+
+        .bbl4 {
+
+            position: absolute;
+            top: 0px;
+            left: 27%;
+             animation: buble 5s  ease-out infinite alternate;
+        }
+
+        .bbl5 {
+
+            position: absolute;
+            top: 0px;
+            left: 35%;
+             animation: buble 4s  linear infinite alternate;
+        }
+
+        .bbl6 {
+
+            position: absolute;
+            top: 0px;
+            left: 40%;
+             animation: buble 2s  ease-in infinite alternate;
+        }
+
+        .bbl7 {
+
+            position: absolute;
+            top: 0px;
+            left: 48%;
+             animation: buble 3s  ease-in-out infinite alternate;
+        }
+
+        .bbl8 {
+
+            position: absolute;
+            top: 0px;
+            left: 56%;
+             animation: buble 5s  ease infinite alternate;
+        }
+
+        .bbl9 {
+
+            position: absolute;
+            top: 0px;
+            left: 63%;
+             animation: buble 5s  linear infinite alternate;
+        }
+
+        .bbl10 {
+
+            position: absolute;
+            top: 0px;
+            left: 75%;
+             animation: buble 4s  ease-out infinite alternate;
+        }
+
+        .bbl11 {
+
+            position: absolute;
+            top: 0px;
+            left: 83%;
+             animation: buble 6s  ease infinite alternate;
+        }
+
+        .bbl12 {
+
+            position: absolute;
+            top: 0px;
+            left: 93%;
+             animation: buble 2s  linear infinite alternate;
+        }
+
+        @keyframes buble {
+            0% {
+                position: absolute;
+                top: 0%;
+               
+            }
+
+            100% {
+                position: absolute;
+                top: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="outer">
+        <div class="box">
+            Techpile
+        </div>
+
+        <div class="bbl1 bbl"><img src="../image/image-removebg-preview.png" class="img1" alt=""></div>
+        <div class="bbl2 bbl"><img src="../image/image-removebg-preview.png" class="img2" alt=""></div>
+        <div class="bbl3 bbl"><img src="../image/image-removebg-preview.png" class="img3" alt=""></div>
+        <div class="bbl4 bbl"><img src="../image/image-removebg-preview.png" class="img4" alt=""></div>
+        <div class="bbl5 bbl"><img src="../image/image-removebg-preview.png" class="img5" alt=""></div>
+        <div class="bbl6 bbl"><img src="../image/image-removebg-preview.png" class="img6" alt=""></div>
+        <div class="bbl7 bbl"><img src="../image/image-removebg-preview.png" class="img7" alt=""></div>
+        <div class="bbl8 bbl"><img src="../image/image-removebg-preview.png" class="img8" alt=""></div>
+        <div class="bbl9 bbl"><img src="../image/image-removebg-preview.png" class="img9" alt=""></div>
+        <div class="bbl10 bbl"><img src="../image/image-removebg-preview.png" class="img10" alt=""></div>
+        <div class="bbl11 bbl"><img src="../image/image-removebg-preview.png" class="img11" alt=""></div>
+        <div class="bbl12 bbl"><img src="../image/image-removebg-preview.png" class="img12" alt=""></div>
+    </div>
+</body>
+
+</html>

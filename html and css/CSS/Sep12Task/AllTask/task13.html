@@ -1,0 +1,127 @@
+<html>
+
+
+<head>
+    <style>
+        #outer {
+            height: 530px;
+            width: 600px;
+            margin: 100px auto;
+        }
+        
+        .a {
+            height: 530px;
+            width: 300px;
+            float: left;
+            background: url("../../image/img1.jpeg");
+            background-size: cover;
+        }
+        
+        .b {
+            min-height: 500px;
+            width: 300px;
+            float: left;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+        
+        .row {
+            height: 30px;
+            width: 300px;
+        }
+        
+        .r1 {
+            height: 30px;
+            width: 40%;
+            float: left;
+        }
+        
+        .r2 {
+            height: 30px;
+            width: 45%;
+            float: left;
+            margin-left: 10px;
+        }
+        
+        .row1 {
+            height: 30px;
+            width: 300px;
+        }
+        
+        .txt {
+            height: 28px;
+            width: 100%;
+            border: 1px solid #dcd6d6;
+        }
+        
+        .txt1 {
+            width: 88%;
+            height: 28px;
+            border: 1px solid #dcd6d6;
+            margin-bottom: 10px;
+        }
+        
+        .btn {
+            height: 30px;
+            width: 110px;
+            background-color: orange;
+            color: white;
+            border: none;
+        }
+        
+        .btn1 {
+            height: 30px;
+            width: 110px;
+            color: rgb(159, 145, 145);
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+        <div class="a"></div>
+        <div class="b">
+            <div style="font-weight:bold;font-size:14px;">STUDENT REGISTRATION FORM</div>
+            <br/>
+            <div class="b1">
+                <div class="row">
+                    <div class="r1"><label>Name:<br/><input type="text" class="txt"/></label></div>
+                    <div class="r2"> <label>Father Name's:<br/>
+                    <input type="text" class="txt"/></label></div>
+                </div><br/>
+                <div class="row1">
+                    <label>Address:<br/>
+                    <input type="text" class="txt1"/></label>
+                    <br/>
+
+                    <label>Gender : <input type="radio" checked/>   Male
+                     <input type="radio" />   female
+                    </label>
+                </div><br/><br/><br/>
+                <div class="row">
+                    <div class="r1"><label>State:<br/><input type="text" class="txt"/></label></div>
+                    <div class="r2"> <label>City:<br/>
+                    <input type="text" class="txt"/></label></div>
+                </div><br/><br/>
+                <div class="row1">
+                    <label>DOB:<br/>
+                    <input type="text" class="txt1"/></label> <label>Pincode :<br/>
+                    <input type="text" class="txt1"/></label> <label>Course :<br/>
+                    <input type="text" class="txt1"/></label> <label>Email ID :<br/>
+                    <input type="text" class="txt1"/></label>
+                </div>
+            </div>
+            <br/> <br/>
+            <br/> <br/>
+            <br/> <br/>
+            <br/><br/><br/> <br/> <br/>
+            <div style="text-align:right">
+                <button class="btn1">Reset All</button>
+                <button class="btn">Submit Form</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

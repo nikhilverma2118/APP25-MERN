@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .outer {
+            width: 1200px;
+            min-height: 500px;
+            margin: 0px auto;
+        }
+
+        .slider {
+            width: 1200px;
+            height: 600px;
+            position: relative;
+            background: linear-gradient(rgba(0, 0, 0, 0.7)), url(../../image/slider4.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        header {
+            width: 1200px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: white;
+            padding: 0px 100px;
+            box-sizing: border-box;
+        }
+
+        .headcontact span {
+            margin-left: 20px;
+        }
+
+        nav{
+            width: 800px;
+            height: 45px;
+            margin: 20px auto;
+            background-color: white;
+            color: black;
+            padding: 0px 100px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        nav ul {
+            list-style-type: none;
+            transform: translateY(-8px);
+            
+        }
+        nav ul li{
+            width: 80px;
+            height: 30px;
+            line-height: 30px;
+            float: left;
+            margin: 5px;
+            text-align: center;
+        }
+        nav ul a{
+            text-decoration: none;
+            color:black;
+        }
+        nav ul a:hover{
+            color: green;
+        }
+        .socialicon span{
+            margin-left: 20px;
+        }
+        .innercontent{
+            width: 400px;
+            height: 200px;
+            position: absolute;
+            top: 40%;
+            left: 15%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: white;
+        }
+        .btn{
+            width: 100px;
+            padding: 8px 15px;
+            box-sizing: border-box;
+            border-radius: 10px 0px 10px 0px;
+            color: white;
+            background-color: red;
+            border: none;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="outer">
+        <div class="slider">
+
+            <header>
+                <div style="font-size: 20px;font-weight: bold;">Kiddy</div>
+                <div class="headcontact">
+                    <span>7465783645</span>
+                    <span>kiddy@gmail.com</span>
+                </div>
+            </header>
+
+            <nav>
+                <div class="menu">
+                    <ul>
+                        <a href="#" style="color: green;"><li>Home</li></a>
+                        <a href="#"><li>About</li></a>
+                        <a href="#"><li>Services</li></a>
+                        <a href="#"><li>Gallery</li></a>
+                        <a href="#"><li>Contact</li></a>
+                    </ul>
+                </div>
+                <div class="socialicon">
+                    <span>1</span>
+                    <span>2</span>
+                    <span>3</span>
+                </div>
+            </nav>
+
+            <div class="innercontent">
+                <div style="font-size: 25px;margin-bottom: 8px;">Bring Fun Life To Your Kids </div>
+                <div>Lorem ipsum dolor sit amet.</div>
+                <button class="btn">About Me</button>
+            </div>
+
+            
+
+
+
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,389 @@
+<!--
+use a root variable :-
+:root{
+    --color1:red;
+    --color2:orang;
+}
+->call the variable:-
+    background:var(--color1)
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            font-family: arial;
+        }
+
+        :root {
+            --docolor: #FF3D00;
+            --locolor: #FFA726;
+        }
+
+        .bg-mycolor {
+            background: linear-gradient(45deg, var(--locolor), var(--docolor));
+        }
+
+        .text-mycolor {
+            color: var(--locolor);
+        }
+
+        #outer {
+            min-height: 1000px;
+            width: 1200px;
+            border: 1px solid black;
+            margin: 0px auto;
+        }
+
+        #top1 {
+            height: 40px;
+            width: 1200px;
+            background: rgba(44, 44, 44, 0.977);
+            padding: 0 150px;
+            box-sizing: border-box;
+            color: white;
+            line-height: 40px;
+
+        }
+
+        .x {
+            width: 300px;
+            height: 40px;
+            float: left;
+            font-size: 13px;
+
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-left {
+            text-align: left;
+        }
+
+        .text-right {
+            text-align: right;
+        }
+
+        #top2 {
+            height: 80px;
+            width: 1200px;
+            background-color: #ececec;
+        }
+
+        .a1 {
+            width: 300px;
+            height: 80px;
+            float: left;
+            font-size: 32px;
+            line-height: 80px;
+            font-weight: bold;
+
+        }
+
+        .a2 {
+            width: 200px;
+            height: 80px;
+            float: left;
+            padding: 20px;
+            box-sizing: border-box;
+            margin-left: 30px;
+
+        }
+
+        #slider {
+            width: 1200px;
+            min-height: 500px;
+            background: linear-gradient(rgba(0, 0, 0, 0.7)), url(../image/img2.jpg);
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            padding: 0px 150px;
+            box-sizing: border-box;
+            animation: imgsliding 4s linear infinite;
+        }
+
+        #left {
+            height: 450px;
+            width: 400px;
+            background: #e0eee02d;
+            float: left;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 20px;
+            box-sizing: border-box;
+            margin-top: 20px;
+            backdrop-filter: blur(2px);
+
+
+        }
+
+        #left input {
+            height: 12%;
+            width: 90%;
+            margin-bottom: 15px;
+            padding-left: 10px;
+            box-sizing: border-box;
+            background: transparent;
+            border: none;
+            border-bottom: 2px solid var(--locolor);
+            color: white;
+
+        }
+
+        ::placeholder {
+            color: var(--locolor);
+        }
+
+        input:focus {
+            outline: none;
+        }
+
+        textarea:focus {
+            outline: none;
+        }
+
+        .ta {
+            height: 30%;
+            width: 90%;
+            margin-bottom: 15px;
+            resize: none;
+            padding: 10px 10px;
+            box-sizing: border-box;
+            background: transparent;
+            border: none;
+            border-bottom: 2px solid var(--locolor);
+            color: white;
+
+        }
+
+        #right {
+            height: 450px;
+            width: 500px;
+            float: left;
+            background: transparent;
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: white;
+        }
+
+        .btn {
+            height: 12%;
+            width: 90%;
+            border: none;
+            border-radius: 5px;
+            color: white;
+        }
+
+        @keyframes imgsliding {
+            0% {
+                background: linear-gradient(rgba(0, 0, 0, 0.7)), url(../image/img2.jpg);
+                background-size: 100% 100%;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+            }
+
+            50% {
+                background: linear-gradient(rgba(0, 0, 0, 0.7)), url(../image/img1.jpeg);
+                background-size: 100% 100%;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+            }
+
+            100% {
+                background: linear-gradient(rgba(0, 0, 0, 0.7)), url(../image/img4.jpeg);
+                background-size: 100% 100%;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+            }
+        }
+
+        nav {
+            height: 50px;
+            width: 1200px;
+            border: 1px solid transparent;
+            box-sizing: border-box;
+            background: rgba(44, 44, 44, 0.977);
+        }
+
+        nav ul {
+            list-style-type: none;
+
+        }
+
+        nav ul li {
+            height: 40px;
+            width: 120px;
+            text-align: center;
+            float: left;
+            transform: translateY(-11px);
+            padding-top: 10px;
+            box-sizing: border-box;
+            transition: 0.5s;
+        }
+
+        nav ul a {
+            color: white;
+        }
+
+        nav ul li:hover {
+            background: #1f1f1f;
+            color: white;
+            border-radius: 10px;
+            transition: 0.5s;
+        }
+
+        #services {
+            height: 300px;
+            width: 1200px;
+            padding: 0px 150px;
+            box-sizing: border-box;
+        }
+
+        .s {
+            height: 280px;
+            width: 280px;
+            background-color: white;
+            float: left;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.4);
+            padding: 15px 20px;
+            box-sizing: border-box;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer" class="bg-mycolor">
+        <div id="top1">
+            <div class="x text-left">An ISO 9001:2385 Certificate Software Company</div>
+            <div class="x text-center">
+                <a href="#" class="bg-mycolor "
+                    style="padding: 5px 15px;text-decoration: none; color: white; border-radius: 50px;">Click to
+                    Purchage Online Course
+                </a>
+            </div>
+            <div class="x text-right">Lorem, ipsum dolor.</div>
+        </div>
+
+        <div id="top2">
+            <div class="a1 text-center">Code <b class="text-mycolor">Helper</b></div>
+            <div class="a2">
+                <b>Call Us</b>
+                +91-3746589374
+            </div>
+            <div class="a2">
+                <b>Mail Us</b>
+                nikhil@gmail.com
+            </div>
+            <div class="a2">
+                <a href="#" class="bg-mycolor "
+                    style="padding: 5px 15px;text-decoration: none; color: white; border-radius: 50px;">Contact Us
+                </a>
+            </div>
+
+        </div>
+
+        <nav class="bg-mycolor">
+            <ul>
+                <a href="#">
+                    <li>Home</li>
+                </a>
+                <a href="#">
+                    <li>About Us</li>
+                </a>
+                <a href="#">
+                    <li>Services</li>
+                </a>
+                <a href="#">
+                    <li>Product</li>
+                </a>
+                <a href="#">
+                    <li>Register</li>
+                </a>
+                <a href="#">
+                    <li>Plan & Pricing </li>
+                </a>
+                <a href="#">
+                    <li>Gallery</li>
+                </a>
+                <a href="#">
+                    <li>Contact Us</li>
+                </a>
+                <a href="#">
+                    <li>Login</li>
+                </a>
+            </ul>
+        </nav>
+
+        <div id="slider">
+            <div id="left">
+                <input type="text" placeholder="Name"><br>
+                <input type="email" placeholder="Email"><br>
+                <input type="number" placeholder="Number"><br>
+                <textarea placeholder="Message" class="ta"></textarea><br>
+                <button class="btn bg-mycolor">Save</button>
+            </div>
+            <div id="right">
+                <div style="font-size: 25px;font-weight: bold;">WELCOME TO <b style="color: var(--locolor);">CODE
+                        HELPER</b></div>
+                <div style="margin-bottom: 10px;">Lorem ipsum dolor sit amet consectetur. <br>sfsdf ipsum dolor sit amet
+                    consectetur.</div>
+                <a href="#" class="bg-mycolor "
+                    style="padding: 5px 15px;text-decoration: none; color: white; border-radius: 50px;">
+                    GET IN TUCH
+                </a>
+            </div>
+        </div>
+
+        <div id="services">
+            <div class="s">
+                <b style="font-size: 20px;">Heading1</b> <br><br>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, facilis.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, facilis.
+            </div>
+            <div class="s">
+                <b style="font-size: 20px;">Heading2</b> <br><br>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, facilis.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, facilis.
+            </div>
+            <div class="s">
+                <b style="font-size: 20px;">Heading3</b> <br><br>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, facilis.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, facilis.
+            </div>
+        </div>
+
+        <div id="intro"></div>
+
+        <div id="product"></div>
+
+        <div id="gallery"></div>
+
+        <div id="contact"></div>
+
+        <div id="login"></div>
+
+        <div id="ufooter"></div>
+
+        <div id="bfooter"></div>
+
+
+    </div>
+</body>
+
+</html>

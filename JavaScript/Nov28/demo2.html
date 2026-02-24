@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <link rel="stylesheet" href="../js/bootstrap.js">
+</head>
+<body>
+    <div class="container">
+        <div class="row w-50 my-5 bg-warning mx-auto rounded">
+            <h2 class="text-center pt-2">Register Form</h2>
+            <div class="my-2">
+                <input id="name" type="text" placeholder="Enter Your Number" class="form-control mb-2">
+                <p class="text-danger ms-2" id="nameError">sdds</p>
+                <input id="email" type="email" placeholder="Enter Your Email" class="form-control mb-2">
+                <p class="text-danger ms-2" id="emailError">sdds</p>
+                <input id="password" type="password" placeholder="Enter Your Password" class="form-control mb-2">
+                <p class="text-danger ms-2" id="passwordError">sdds</p>
+                <button class="form-control" onclick="allHandle()" > Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+        const allHandle=()=>{
+            //input 
+            const name=document.getElementById("name")
+            const email=document.getElementById("email")
+            const password=document.getElementById("password")
+            //errorshow
+            const nameError=document.getElementById("nameError")
+            const emailError=document.getElementById("emailError")
+            const passwordError=document.getElementById("passwordError")
+
+            const isValid=true;
+
+            if(name.value.trim()===""){
+                nameError.innerHTML="field is required"
+                isValid=false;
+            }
+            else if(name.value>2){
+                name
+            }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            if(isValid){
+                alert("form successfully")
+            }
+
+           
+
+           
+            
+            
+
+            
+        }
+
+    </script>
+</body>
+</html>

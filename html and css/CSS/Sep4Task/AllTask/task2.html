@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #outer {
+            width: 600px;
+            height: 400px;
+            background-color: aqua;
+        }
+        .inn1 {
+            width: 100px;
+            height: 400px;
+            background: red;
+            float: left;
+        }
+        .inn2 {
+            width: 400px;
+            height: 400px;
+            background: rgb(30, 9, 9);
+            float: left;
+        }
+        .a {
+            width: 400px;
+            height: 100px;
+            background-color: blue;
+        }
+        .b {
+            width: 400px;
+            height: 200px;
+            background-color: rgb(255, 0, 81);
+        }
+        .b1 {
+            width: 133.3px;
+            height: 200px;
+            background-color: rgb(212, 255, 22);
+            float: left;
+        }
+        .b2 {
+            width: 133.3px;
+            height: 200px;
+            background-color: rgb(22, 255, 65);
+            float: left;
+        }
+        .b3 {
+            width: 133.3px;
+            height: 200px;
+            background-color: rgb(255, 22, 104);
+            float: left;
+        }
+    </style>
+</head>
+<body>
+    <div id="outer">
+        <div class="inn1"></div>
+        <div class="inn2">
+            <div class="a"></div>
+            <div class="b">
+                <div class="b1"></div>
+                <div class="b2"></div>
+                <div class="b3"></div>
+            </div>
+            <div class="a"></div>
+        </div>
+        <div class="inn1"></div>
+    </div>
+</body>
+</html>

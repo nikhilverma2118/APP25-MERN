@@ -1,0 +1,95 @@
+<html>
+
+<head>
+    <style>
+        #calc {
+            width: 220px;
+            min-height: 360px;
+            background-color: #1f1f1f;
+            border-radius: 1px;
+            margin: 100px auto;
+            box-sizing: border-box;
+            padding: 10px;
+            ;
+        }
+        
+        #txt {
+            height: 40px;
+            color: white;
+            width: 95%;
+            border: none;
+            font-size: 40px;
+            margin: 10px;
+            background-color: #1f1f1f;
+            text-align: right;
+        }
+        
+        .rwo {
+            height: 50px;
+            width: 200px;
+        }
+        
+        .col {
+            height: 40px;
+            width: 40px;
+            float: left;
+            border: 1px solid grey;
+            box-sizing: border-box;
+            margin: 5px;
+            text-align: center;
+            font-size: 20px;
+            border-radius: 50px;
+            line-height: 40px;
+            color: white;
+            background-color: grey;
+        }
+        
+        .a {
+            background-color: orange;
+            color: white
+        }
+        
+        .b {
+            background-color: lightgrey;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="calc"><br/><br/>
+        <textarea id="txt">7744</textarea>
+        <div class="row">
+            <div class="col b">C</div>
+            <div class="col b">+/-</div>
+            <div class="col b">%</div>
+            <div class="col a">+</div>
+        </div>
+        <div class="row">
+            <div class="col">7</div>
+            <div class="col">8</div>
+            <div class="col">9</div>
+            <div class="col a">x</div>
+        </div>
+        <div class="row">
+            <div class="col">4</div>
+            <div class="col">5</div>
+            <div class="col">6</div>
+            <div class="col a">-</div>
+        </div>
+        <div class="row">
+            <div class="col">1</div>
+            <div class="col">2</div>
+            <div class="col">3</div>
+            <div style="background-color: orange;" class="col">+</div>
+        </div>
+        <div class="row">
+            <div style="width:90px;" class="col">0</div>
+
+            <div class="col">,</div>
+            <div class="col a">=</div>
+        </div>
+    </div>
+</body>
+
+</html>

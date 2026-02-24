@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .a{
+            width: 200px;
+            height: 50px;
+            position: absolute;
+        }
+        .a1{
+            background-color: red;
+            animation: abc 5s linear infinite alternate ;
+            
+        }
+        .a2{
+            background-color: #00ff66;
+            animation: abc 5s ease infinite alternate ;
+        }
+        .a3{
+            background-color: #0011ff;
+            animation: abc 5s ease-in infinite alternate ;
+        }
+        .a4{
+            background-color: #d4ff00;
+             animation: abc 5s ease-in-out infinite alternate ;
+        }
+        .a5{
+            background-color: #ff0099;
+             animation: abc 5s ease-out infinite alternate ;
+        }
+        .a6{
+            background-color: #0095ff;
+             animation: abc 5s step-start infinite alternate ;
+        }
+
+        @keyframes abc{
+            from{
+                
+            }
+            to{
+
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="a1 a">Linear</div>
+    <div class="a2 a">Ease</div>
+    <div class="a3 a">Ease-in</div>
+    <div class="a4 a">ease-out</div>
+    <div class="a5 a">ease-in-out</div>
+    <div class="a6 a">step</div>
+</body>
+</html>

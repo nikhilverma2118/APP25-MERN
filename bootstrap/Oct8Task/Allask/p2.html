@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+       <link rel="stylesheet" href="../../css/bootstrap.css">
+        <link rel="stylesheet" href="../../css/all.css">
+        <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background-image: url(images/bg_banner.png);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+        }
+
+        .form-control-glass {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #fff;
+        }
+
+        .form-control-glass::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .form-control-glass:focus {
+            background: rgba(255, 255, 255, 0.2);
+            border-color: rgba(255, 255, 255, 0.5);
+            box-shadow: none;
+            color: #fff;
+        }
+
+        .btn-social {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #fff;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2rem;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-social:hover {
+            background: rgba(255, 255, 255, 0.3);
+            color: #fff;
+        }
+    </style>
+    </head>
+    <body class="d-flex justify-content-center align-items-center">
+
+        <div class="p-5 glass-card rounded-4"
+            style="max-width: 500px; width: 100%;">
+            <h2 class="text-center mb-4 text-white">Register Form</h2>
+            <form>
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <input type="text"
+                            class="form-control form-control-glass rounded-3"
+                            placeholder="First name" aria-label="First name">
+                    </div>
+                    <div class="col-md-6 mt-3 mt-md-0">
+                        <input type="text"
+                            class="form-control form-control-glass rounded-3"
+                            placeholder="Last name" aria-label="Last name">
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <input type="email"
+                        class="form-control form-control-glass rounded-3"
+                        placeholder="Email address">
+                </div>
+                <div class="mb-4">
+                    <input type="password"
+                        class="form-control form-control-glass rounded-3"
+                        placeholder="Password">
+                </div>
+                <div class="mb-4 d-flex justify-content-center">
+                    <div class="form-check">
+                        <input class="form-check-input"
+                            type="checkbox" id="newsletterCheck">
+                        <label class="form-check-label text-white"
+                            for="newsletterCheck">
+                            Subscribe to our newsletter
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit"
+                    class="btn btn-light w-100 py-2 fw-bold rounded-3 mb-3">SIGN
+                    UP</button>
+            </form>
+
+            <p class="text-center text-white-50 mb-3">or sign up with:</p>
+
+            <div class="d-flex justify-content-center">
+                <a href="#" class="btn btn-social rounded-circle mx-2"><i
+                        class="fab fa-google"></i></a>
+                <a href="#" class="btn btn-social rounded-circle mx-2"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="#" class="btn btn-social rounded-circle mx-2"><i
+                        class="fab fa-twitter"></i></a>
+                <a href="#" class="btn btn-social rounded-circle mx-2"><i
+                        class="fab fa-github"></i></a>
+            </div>
+        </div>
+
+        <script src="../js/bootstrap.bundle.js"></script>
+    </body>
+</html>

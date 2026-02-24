@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .main {
+            width: 450px;
+            height: 360px;
+            background-color: gray;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .formdiv {
+            width: 430px;
+            height: 340px;
+            background-color: white;
+        }
+
+        .field12 {
+            width: 420px;
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 5px;
+            box-sizing: border-box;
+        }
+
+        .field12 input {
+            width: 190px
+        }
+
+        .allfield {
+            width: 430px;
+            height: 285px;
+            padding: 5px 10px;
+            box-sizing: border-box;
+        }
+        .allfield input{
+            margin: 5px;
+            height:20px
+        }
+        .inputA{
+            width:200px;
+        }
+        .inputB{
+            width:300px;
+        }
+        .allfield textarea{
+            width:380px;
+            height:60px;
+        }
+        .fieldbox {
+            width: 215px;
+            height: 40px;
+            margin-left: 2px;
+        }
+        .allfield button{
+            width:80px;
+            height:25px
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="formdiv">
+            <div class="field12">
+                <div class="fieldbox">
+                    <label for="">Field1</label>
+                    <input type="text" placeholder="text1">
+                </div>
+                <div class="fieldbox">
+                    <label for="">Field2</label>
+                    <input type="text" placeholder="text2">
+                </div>
+            </div>
+            <div class="allfield">
+                <label for="">
+                    Field3<br>
+                    <input class="inputA" list="combo" type="text" value="Combo1">
+                    <datalist id="combo">
+                        <option value="Combo1" selected>Combo1</option>
+                    </datalist>
+                </label><br>
+                <label for="">
+                    Field4<br>
+                    <input class="inputB" type="text" placeholder="text4">
+                </label><br>
+                <label for="">
+                    Field5 <br>
+                    <input class="inputB" type="text" placeholder="text5">
+                </label><br>
+                <label for="">
+                    Field6 <br>
+                    <textarea name="" id="" ></textarea>
+                </label><br>
+
+                <button>OK</button>
+                <button>CANCEL</button>
+
+            </div>
+
+
+        </div>
+    </div>
+</body>
+
+</html>

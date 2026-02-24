@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <link rel="stylesheet" href="../../css/bootstrap.css">
+        <link rel="stylesheet" href="../../css/all.css">
+
+        <style>
+        :root {
+            --form-bg: #ffffff;
+            --gradient-start: #a8a0f2;
+            --gradient-end: #61d7d6;   
+            --text-color-muted: #6c757d;
+            --link-color: #007bff; 
+            --input-border-color: #ced4da;
+            --input-focus-border-color: #86b7fe; 
+        }
+
+        body {
+            background:linear-gradient(#a8a0f2b0,#61d7d59a), url(images/p6-banner.avif);
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .form-card {
+            max-width: 550px;
+            width: 100%;
+            background-color: var(--form-bg);
+            border-radius: 10px;
+            padding: 40px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-title {
+            font-weight: 700;
+            color: #343a40;
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+        }
+
+        .input-group-custom .form-control,
+        .input-group-custom .input-group-text {
+            border: 1px solid var(--input-border-color);
+            border-radius: 5px;
+            background-color: #f8f9fa;
+            padding: 0.75rem 1rem;
+            height: auto;
+            color: #495057;
+        }
+
+        .input-group-custom .form-control {
+            border-right: none;
+        }
+
+        .input-group-custom .input-group-text {
+            border-left: none;
+            background-color: #f8f9fa;
+            color: var(--text-color-muted);
+        }
+
+        .input-group-custom .form-control::placeholder {
+            color: var(--text-color-muted);
+        }
+
+        .input-group-custom .form-control:focus {
+            outline: none;
+            box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25); 
+            border-color: var(--input-focus-border-color);
+        }
+
+        .input-group-custom:focus-within .form-control,
+        .input-group-custom:focus-within .input-group-text {
+            border-color: var(--input-focus-border-color);
+        }
+
+        .form-check-label a {
+            color: var(--link-color);
+            font-weight: 600;
+        }
+
+        .btn-gradient {
+            background: linear-gradient(to right, var(--gradient-start), var(--gradient-end));
+            border: none;
+            color: #fff;
+            font-weight: 600;
+            padding: 12px 0;
+            border-radius: 5px;
+            transition: opacity 0.3s ease;
+        }
+
+        .btn-gradient:hover {
+            opacity: 0.9;
+            color: #fff;
+        }
+        
+        .footer-link {
+            color: var(--link-color);
+            font-weight: 600;
+        }
+    </style>
+    </head>
+    <body>
+
+        <div class="form-card text-center">
+            <h3 class="form-title mb-5">CREATE ACCOUNT</h3>
+
+            <form>
+                <div class="input-group input-group-custom mb-3">
+                    <input type="text" class="form-control"
+                        placeholder="Your Name" aria-label="Your Name">
+                    <span class="input-group-text"><i
+                            class="far fa-user"></i></span>
+                </div>
+
+                <div class="input-group input-group-custom mb-3">
+                    <input type="email" class="form-control"
+                        placeholder="Your Email" aria-label="Your Email">
+                    <span class="input-group-text"></span>
+                </div>
+
+                <div class="input-group input-group-custom mb-3">
+                    <input type="password" class="form-control"
+                        placeholder="Password" aria-label="Password">
+                    <span class="input-group-text"><i
+                            class="fas fa-eye"></i></span>
+                </div>
+
+                <div class="input-group input-group-custom mb-4">
+                    <input type="password" class="form-control"
+                        placeholder="Repeat your password"
+                        aria-label="Repeat your password">
+                    <span class="input-group-text"><i
+                            class="fas fa-eye-slash"></i></span>
+                </div>
+
+                <div class="form-check text-start mb-4">
+                    <input class="form-check-input" type="checkbox" value
+                        id="agreeTerms">
+                    <label class="form-check-label text-muted fw-bold">
+                        I agree all statements in <a href="#"
+                            class="text-decoration-none text-dark">Terms of
+                            service</a>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-gradient w-100 mb-4">SIGN
+                    UP</button>
+            </form>
+
+            <p class="text-muted">
+                Have already an account? <a href="#"
+                    class="text-dark footer-link">Login here</a>
+            </p>
+        </div>
+
+        <script src="../../js/bootstrap.js"></script>
+    </body>
+</html>

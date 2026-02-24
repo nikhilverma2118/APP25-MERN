@@ -1,0 +1,89 @@
+<html>
+
+<head>
+    <style>
+        body {
+            background: #4cb050;
+        }
+        
+        #outer {
+            height: 430px;
+            width: 300px;
+            background: white;
+            margin: 100px auto;
+            border-radius: 5px;
+        }
+        
+        #row {
+            text-align: center;
+            padding-top: 15px;
+            box-sizing: border-box;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 25px;
+        }
+        
+        #row1 {
+            min-height: 200px;
+            width: 300px;
+            background-color: white;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        
+        .txt {
+            min-height: 30px;
+            width: 100%;
+            border: 1px solid #e8e8e8;
+            box-shadow: 0px 0px 6px 1px rgba(255, 255, 250, .6);
+            margin-bottom: 13px;
+        }
+        
+        .btn {
+            width: 98%;
+            height: 30px;
+            text-align: center;
+            color: white;
+            background: #5eb459;
+            border: none;
+            font-weight: bold;
+            border-radius: 20px;
+        }
+        
+         ::placeholder {
+            padding: 10px;
+            box-sizing: border-box;
+            color: #e2e2e2;
+        }
+        
+        .txt1 {
+            min-height: 70px;
+            width: 100%;
+            border: 1px solid #e8e8e8;
+            box-shadow: 0px 0px 6px 1px rgba(255, 255, 250, .6);
+            margin-bottom: 10px;
+            resize: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+        <div id="row">Colorlib Contact Form</div>
+        <div id="row1">
+            <label><input class="txt" type="text" placeholder="Your Name"/></label><br/>
+            <label><input class="txt" type="text" placeholder="Your Email Address"/></label>
+            <label><input class="txt" type="number" placeholder="Your Phone Number(Optional)"/></label><br/>
+            <label><input class="txt" type="email" placeholder="Your Website(Optional)"/></label><br/>
+            <label><textarea class="txt1" placeholder="Type your message here...."></textarea></label><br/>
+            <br/> <button class="btn">SUBMIT</button>
+            <br/>
+            <div style="text-align:center;">
+                <p>Designed by
+                    <a href="">Colorlib</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

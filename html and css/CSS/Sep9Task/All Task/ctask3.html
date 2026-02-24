@@ -1,0 +1,87 @@
+<html>
+
+<head>
+    <style></style>
+</head>
+<style>
+    #outer {
+        width: 300px;
+        min-height: 360px;
+        background-color: black;
+        border-radius: 10px;
+        margin: 100px auto;
+        padding: 40px;
+        box-sizing: border-box;
+    }
+    
+    #text {
+        width: 97%;
+        height: 50px;
+        background-color: black;
+        color: white;
+        font-weight: bold;
+        margin: 4px;
+        border: none;
+    }
+    
+    .row {
+        width: 220px;
+        height: 50px;
+    }
+    
+    .col {
+        height: 40px;
+        width: 49px;
+        float: left;
+        box-sizing: border-box;
+        margin: 3px;
+        text-align: center;
+        font-size: 20px;
+        border-radius: 1px;
+        line-height: 40px;
+        color: white;
+    }
+    
+    .z {
+        background-color: orange;
+    }
+    
+    .y {
+        background-color: white;
+        color: black;
+    }
+</style>
+
+<body>
+    <div id="outer">
+        <textarea style="font-size:30px;text-align:right;" id="text">375</textarea>
+        <div class="row">
+            <div class="col z ">%</div>
+            <div class="col z ">/</div>
+            <div class="col z ">-</div>
+            <div class="col z">+</div>
+        </div>
+        <div class="row ">
+            <div class="col y">9</div>
+            <div class="col y">8</div>
+            <div class="col y">7</div>
+            <div class="col y">6</div>
+        </div>
+        <div class="row ">
+            <div class="col y">5</div>
+            <div class="col y">4</div>
+            <div class="col y">3</div>
+            <div class="col y">2</div>
+        </div>
+        <div class="row ">
+            <div class="col y">1</div>
+            <div class="col y">0</div>
+            <div class="col y">.</div>
+            <div style="background-color: green;" class="col">=</div>
+        </div>
+        <div class="row">
+            <div style="background-color: red;" class="col">c</div>
+        </div>
+</body>
+
+</html>

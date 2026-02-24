@@ -1,0 +1,43 @@
+<!--
+Animation
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        .loader{
+            width:100px;
+            height: 100px;
+            margin: 100px auto;
+            border-radius: 50%;
+            animation: abc 2s linear infinite;
+        }
+        @keyframes abc{
+            0%{
+                transform: rotate(0deg);
+                box-shadow:2px 2px 5px red ;
+            }
+            50%{
+                transform: rotate(180deg);
+                box-shadow: 2px 2px 5px yellow;
+            }
+            100%{
+                transform: rotate(360deg);
+                 box-shadow: 2px 2px 5px greenyellow;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="loader">
+
+    </div>
+</body>
+</html>

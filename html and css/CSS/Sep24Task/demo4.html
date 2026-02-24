@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: rgba(0, 0, 0, .7);
+        }
+
+        .loderouter {
+            height: 30px;
+            width: 200px;
+            margin: 240px auto;
+        }
+
+        .loder {
+            height: 20px;
+            width: 20px;
+            margin: 0px 2px;
+            background-color: white;
+            float: left;
+            border-radius: 50%;
+            animation: abc 3s linear infinite;
+            margin-bottom: 20px;
+            
+            
+        }
+
+        @keyframes abc {
+            0%,100% {
+                transform: scale(0);
+                opacity: .6;
+            }
+
+            50% {
+                transform: scale(1.3);
+                opacity: 1;
+            }
+
+        }
+
+        .loder:nth-child(1) {
+            animation-delay: .2s;
+            background-color: palegreen;
+        }
+
+        .loder:nth-child(2) {
+            animation-delay: .4s;
+            background-color: #e80e33;
+        }
+
+        .loder:nth-child(3) {
+            animation-delay: .6s;
+            background-color: yellow;
+
+        }
+
+        .loder:nth-child(4) {
+            animation-delay: .8s;
+            background-color: yellowgreen;
+        }
+
+        .loder:nth-child(5) {
+            animation-delay: 1s;
+            background-color: purple;
+        }
+
+        .loder:nth-child(6) {
+            animation-delay: 1.2s;
+            background-color: aqua;
+        }
+        h1{
+            text-align: center;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="loderouter">
+        <div class="loder"></div>
+        <div class="loder"></div>
+        <div class="loder"></div>
+        <div class="loder"></div>
+        <div class="loder"></div>
+        <div class="loder"></div>
+        <BR></BR>
+        <h1>
+            <span style="color: red;">G</span>
+            <span style="color:green ;">O</span>
+            <span style="color: orange;">O</span>
+            <span style="color:blue ;">G</span>
+            <span style="color:red ;">L</span>
+            <span style="color:brown ;">E</span>
+            
+        </h1>
+    </div>
+</body>
+
+</html>
